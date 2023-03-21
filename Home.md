@@ -7,4 +7,4 @@
 * [Pipeline van het project](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Pipeline)
 * [Gitflow van het project](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Gitflow)
 * [Notulen](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Notulen)
-* [Trello/Planning](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Agile-Planning)
+* [Trello/Planning](https://trello.com/b/w60wkKSU/examen-paraphrenia)
