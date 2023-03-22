@@ -32,7 +32,7 @@ Branch naming is relatively simple. It is made out of the type of branch, a slas
 # Creating a new branch
 To make a new branch, simply open Github Desktop. Then, press the "current branch" button at the top. There will be a popup, where you can select which branch you are working in. Select develop. Then, press the current branch button again, and press the new branch button. Select Develop as the base branch and give it an appropiate name. Github Desktop will now switch to that new branch, and allow you to publish it to github with the button next to the current branch button.
 
-![Create Branch](https://user-images.githubusercontent.com/34209869/219022266-d03fc9e6-06d1-47fb-bd72-b4e504e2e9e0.PNG)
+<img width="296" alt="Screenshot 2023-03-22 092331" src="https://user-images.githubusercontent.com/53999981/226842411-020499a7-a475-478a-9150-3748f794d34a.png">
 
 # Commiting changes
 When your work is finished, github will list the changes you made. In the bottom left, you can give your changes a title, and a description. Please add a clear description of what is [ADDED], [CHANGED] or [REMOVED]. After making the title and description, click the commit button in the bottom left. After that, press the push button at the top to upload to github.
