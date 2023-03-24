@@ -1,10 +1,10 @@
-# Voorbeeld Examen wiki!
+# Paraphrenia Github Wiki!
 
 **Hier vind je de links naar de volgende producten:**
-* [Functioneel Ontwerp van de game](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Functioneel-Ontwerp)
-* [Technisch ontwerp van de game](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Technisch-Ontwerp)
-* [Code Conventions voor het project](https://calvin-davidsons-organization.gitbook.io/unity-styleguide/)
-* [Pipeline van het project](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Pipeline)
-* [Gitflow van het project](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Gitflow)
-* [Notulen](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Notulen)
+* [Functional Design Document](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Functioneel-Ontwerp)
+* [Technical Design Document](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Technisch-Ontwerp)
+* [Code Conventions]](https://calvin-davidsons-organization.gitbook.io/unity-styleguide/)
+* [Project Import Pipeline]](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Pipeline)
+* [Project Gitflow]](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Gitflow)
+* [Notes](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Notulen)
 * [Trello/Planning](https://trello.com/b/w60wkKSU/examen-paraphrenia)
