@@ -1,2 +1,35 @@
-# Functional Design
+## Client Requirements
 
+The client this project is being developed for is Linx Interactive. This company requested a co-op game with asymmetrical gameplay. This game could be played on any platform, with complete creative freedom for our team.
+
+## Finalized functional concept
+
+Our team came up with a Horror game concept for the client:
+
+"Paraphrenia is played online, with two players. Both players play a different role in the game. The first player plays a Mental Health Patient, called Edith Hall. The patient is restrained in a wheelchair and cannot speak. Instead, they can communicate through the use of basic body motion, like nodding, shaking their head, or leaning in certain directions. The Patient can see paranormal activity, which they must communicate to the second player in order to solve puzzles. The second player plays a Nurse. The nurse can move the wheelchair around and ask the patient questions through in-game chat, though they can also walk around alone. Through interpreting the Patient's limited responses on their questions, the Nurse must attempt to solve puzzles."
+
+## Functional design
+
+The functional design of this game can be split up in a few different parts:
+* Patient player
+* Nurse player
+* Ghost
+* Puzzles
+* Multiplayer system
+
+# Patient player
+In our original concept we wanted one player to be able to obtain information the other player could not, but be limited in the ability to act on that information. We decided to do this by limiting this player's ability to move and communicate. This takes form in the patient player being restrained into a wheelchair that they cannot move themselves, and giving them only motions to use for communication, while the Nurse players gains text communication.
+
+# Nurse player
+The nurse player is the one with the freedom of movement, so we had to figure out how to keep the players together. By limiting the information the Nurse can obtain in the puzzles, the Nurse becomes forced to keep the Patient player close to themselves.
+
+# Ghost
+We decided we wanted to implement a driving force or time limit to keep the players on the move and to force them to continue solving the puzzles. We decided to turn this driving force into a source of information and story to solve multiple problems at the same time. This takes form as a ghost that roams the building and leaves evidences that the players can use to solve the puzzles, while at the same time presenting a threat to the players.
+
+# Puzzles
+For puzzles our concepts were heavily inspired by escape rooms. Escape room puzzles require critical thinking skills and good communication. This is ideal for the goals of the game. Puzzle concepts we have so far include:
+* Inserting a certain floppy disk into a PC to obtain a password to a door.
+* Finding a key to a under a rug that the ghost moved, which allows the players to open a locked door.
+
+# Multiplayer system
+As this game is co-op, we had to choose between various options for multiplayer. Because we want to limit what information can be exchanged between the players, we decided that we do not want to use split screen / local multiplayer systems, as the players could simply watch each other's screens. Instead, we will have the ability for the players to connect with each other online through a server.
