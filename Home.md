@@ -1,6 +1,6 @@
 # Paraphrenia Github Wiki!
 
-**Hier vind je de links naar de volgende producten:**
+**Here are links to various documents within the project:**
 * [Functional Design Document](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Functional-Design)
 * [Technical Design Document](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Technical-Design)
 * [Asset Workflows](https://app.gitbook.com/o/NFJ889KxekmyXEM9gHaM/s/EGtvS1OCIYY2s2pcfrJ9/workflow-and-versiebeheer/asset-workflows)
