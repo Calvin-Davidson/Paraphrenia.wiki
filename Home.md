@@ -2,6 +2,7 @@
 * [Trello/Planning](https://trello.com/b/w60wkKSU/examen-paraphrenia)
 
 # Paraphrenia Design Documents
+* [Concepts](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Concepts)
 * [Functional Design Document](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Functional-Design)
 * [Technical Design Document](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Technical-Design)
 
