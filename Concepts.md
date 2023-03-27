@@ -22,4 +22,6 @@ A 3D platforming and exploration game where players must work together to climb 
 ![Paraphrenia OPC](https://github.com/Calvin-Davidson/Paraphrenia/blob/feature/onepageconcepts/OnePageConcepts/OPC_Paraphrenia.png)
 A heavy horror puzzle game where a Nurse and Patient must combine their abilities to move and see to solve puzzles together.
 
-After internal debate, the choice was made to go forward with the Paraphrenia concept.
+# Results
+
+After internal debate, the choice was made to go forward with the Paraphrenia concept. This concept resonated within the team the most, and gained immediate approval from the client:
