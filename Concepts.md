@@ -26,4 +26,4 @@ A heavy horror puzzle game where a Nurse and Patient must combine their abilitie
 
 After internal debate, the choice was made to go forward with the Paraphrenia concept. This concept resonated within the team the most, and gained immediate approval from the client:
 
-![Client Concept Approval](https://github.com/Calvin-Davidson/Paraphrenia/blob/feature/client_communication/ClientCommunication/ConceptApproval.md)
+[Client Concept Approval](https://github.com/Calvin-Davidson/Paraphrenia/blob/feature/client_communication/ClientCommunication/ConceptApproval.md)
