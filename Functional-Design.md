@@ -22,10 +22,10 @@ The functional design of this game can be split up in a few different parts:
 * Multiplayer system
 
 ## Patient player
-In our original concept we wanted one player to be able to obtain information the other player could not, but be limited in the ability to act on that information. We decided to do this by limiting this player's ability to move and communicate. This takes form in the patient player being restrained into a wheelchair that they cannot move themselves, and giving them only basic body motions to use for communication, while the Nurse players gains text communication.
+In our original concept we wanted one player to be able to obtain information the other player could not, but be limited in the ability to act on that information. We decided to do this by limiting the Patient's ability to move and communicate. This takes form in the Patient player being restrained into a wheelchair that they cannot move themselves, and giving them only basic body motions to use for communication, while the Nurse players gains text communication.
 
 ## Nurse player
-The nurse player is the one with the freedom of movement, so we had to figure out how to keep the players together. By limiting the information the Nurse can obtain in the puzzles, the Nurse becomes forced to keep the Patient player close to themselves.
+The Nurse player is the one with the freedom of movement, so we had to figure out how to keep the players together. By limiting the information the Nurse can obtain in the puzzles, the Nurse becomes forced to keep the Patient player close to themselves. The nurse can do this by moving the wheelchair that the patient is restrained into. The Nurse can do so by interacting with the wheelchair. Other than that, the Nurse can also use text chat to communicate with the Patient, and the Nurse can pick up items related to puzzle elements.
 
 ## Ghost
 We decided we wanted to implement a driving force or time limit to keep the players on the move and to force them to continue solving the puzzles. We decided to turn this driving force into a source of information and story to solve multiple problems at the same time. This takes form as a ghost that roams the building and leaves evidences that the players can use to solve the puzzles, while at the same time presenting a threat to the players.
