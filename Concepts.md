@@ -12,7 +12,11 @@ Puzzle game where the players play an upper and lower body. Together, they must 
 
 # Together Breakfast
 ![Together Breakfast OPC](https://github.com/Calvin-Davidson/Paraphrenia/blob/feature/onepageconcepts/OnePageConcepts/OPC_TogetherBreakfast.png)
-Platformer game where an egg and a bacon work together to reach the end of the level. The bacon is more mobile as the egg is afraid to break when jumping, while the egg can perform more actions as it's heavy enough to push things around, which the bacon cannot.
+2D platformer game where an egg and a bacon work together to reach the end of the level. The bacon is more mobile as the egg is afraid to break when jumping, while the egg can perform more actions as it's heavy enough to push things around, which the bacon cannot.
+
+# A Long Walk To Freedom
+![A Long Walk To Freedom OPC](https://github.com/Calvin-Davidson/Paraphrenia/blob/feature/onepageconcepts/OnePageConcepts/OPC_ALongWalkToFreedom.png)
+A 3D platforming and exploration game where players must work together to climb onto obstacles, or move objects together.
 
 # Paraphrenia
 ![Paraphrenia OPC](https://github.com/Calvin-Davidson/Paraphrenia/blob/feature/onepageconcepts/OnePageConcepts/OPC_Paraphrenia.png)
