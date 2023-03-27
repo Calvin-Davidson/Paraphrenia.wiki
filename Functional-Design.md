@@ -32,6 +32,7 @@ We decided we wanted to implement a driving force or time limit to keep the play
 For puzzles our concepts were heavily inspired by escape rooms. Escape room puzzles require critical thinking skills and good communication. This is ideal for the goals of the game. Puzzle concepts we have so far include:
 * Inserting a certain floppy disk into a PC to obtain a password to a door.
 * Finding a key to a under a rug that the ghost moved, which allows the players to open a locked door.
+* Find a Vodoo Doll with a pin pushed into its leg. Nearby is a dead body. In the body's pants pocket is a key.
 
 ## Multiplayer system
 As this game is co-op, we had to choose between various options for multiplayer. Because we want to limit what information can be exchanged between the players, we decided that we do not want to use split screen / local multiplayer systems, as the players could simply watch each other's screens. Instead, we will have the ability for the players to connect with each other online through a server.
