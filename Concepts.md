@@ -17,3 +17,5 @@ Platformer game where an egg and a bacon work together to reach the end of the l
 # Paraphrenia
 ![Paraphrenia OPC](https://github.com/Calvin-Davidson/Paraphrenia/blob/feature/onepageconcepts/OnePageConcepts/OPC_Paraphrenia.png)
 A heavy horror puzzle game where a Nurse and Patient must combine their abilities to move and see to solve puzzles together.
+
+After internal debate, the choice was made to go forward with the Paraphrenia concept.
