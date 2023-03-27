@@ -1,3 +1,5 @@
+[Home](https://github.com/Calvin-Davidson/Paraphrenia/wiki)
+
 # Client Requirements
 
 The client this project is being developed for is Linx Interactive. This company requested a co-op game with asymmetrical gameplay. This game could be played on any platform, with complete creative freedom for our team.
