@@ -8,6 +8,8 @@ The client this project is being developed for is Linx Interactive. This company
 
 Our team came up with a Horror game concept for the client:
 
+![Paraphrenia OPC](https://github.com/Calvin-Davidson/Paraphrenia/blob/feature/onepageconcepts/OnePageConcepts/OPC_Paraphrenia.png)
+
 "Paraphrenia is played online, with two players. Both players play a different role in the game. The first player plays a Mental Health Patient, called Edith Hall. The patient is restrained in a wheelchair and cannot speak. Instead, they can communicate through the use of basic body motion, like nodding, shaking their head, or leaning in certain directions. The Patient can see paranormal activity, which they must communicate to the second player in order to solve puzzles. The second player plays a Nurse. The nurse can move the wheelchair around and ask the patient questions through in-game chat, though they can also walk around alone. Through interpreting the Patient's limited responses on their questions, the Nurse must attempt to solve puzzles."
 
 # Functional design
