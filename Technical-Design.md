@@ -23,7 +23,11 @@ The nurse player has basic movement which includes a player and camera controlle
 The ghost has a simple AI that drives its actions. Based on trigger volumes, we can drive where it can and cannot roam, and/or force it to do certain actions we want it to perform so it provides the information the players need to solve the puzzles.
 
 ## Event scripting
-We will be building basic systems that allows us to script behavior at a very high level within our level design. One example is our timer script. This script simply alternates between an on and off state, with random minimum and maximum delays between each switch. When switching states, the script calls an UnityEvent that can drive other behavior. This script will be used to randomly open or close doors, or to make lights flicker. A second system will be a volume based trigger system, that can invoke UnityEvents as well, based on either the Nurse, Patient or both players entering or leaving the volume.
+We will be building basic systems that allows us to script behavior at a very high level within our level design. One example is our timer script. This script simply alternates between an on and off state, with random minimum and maximum delays between each switch. When switching states, the script calls an UnityEvent that can drive other behavior. This script will be used to randomly open or close doors, or to make lights flicker.
+
+A second system will be a volume based trigger system, that can invoke UnityEvents as well, based on either the Nurse, Patient or both players entering or leaving the volume.
+
+Lastly, all these rudamentary control scripts will be enabled or disabled through a master state manager script. This script will keep track of player progress, and make sure puzzles cannot be skipped / sequence broken.
 
 ## Multiplayer system
 For our multiplayer system we are prototyping various systems, all based on Unity's netcode. We are attempting P2P direct connections, but also a Proton server, but also a local host system so we can test multiplayer behavior on a single device. Our goal is to make a system that allows players to play without being forced to be on the same network.
