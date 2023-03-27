@@ -1,3 +1,5 @@
+[Home](https://github.com/Calvin-Davidson/Paraphrenia/wiki)
+
 # Introduction
 
 To ensure a proper realisation of the product, we designed all our technical systems in advance, and document these designs as a guide for implementation.
