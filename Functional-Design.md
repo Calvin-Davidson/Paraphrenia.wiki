@@ -22,7 +22,7 @@ The functional design of this game can be split up in a few different parts:
 * Multiplayer system
 
 ## Patient player
-In our original concept we wanted one player to be able to obtain information the other player could not, but be limited in the ability to act on that information. We decided to do this by limiting this player's ability to move and communicate. This takes form in the patient player being restrained into a wheelchair that they cannot move themselves, and giving them only motions to use for communication, while the Nurse players gains text communication.
+In our original concept we wanted one player to be able to obtain information the other player could not, but be limited in the ability to act on that information. We decided to do this by limiting this player's ability to move and communicate. This takes form in the patient player being restrained into a wheelchair that they cannot move themselves, and giving them only basic body motions to use for communication, while the Nurse players gains text communication.
 
 ## Nurse player
 The nurse player is the one with the freedom of movement, so we had to figure out how to keep the players together. By limiting the information the Nurse can obtain in the puzzles, the Nurse becomes forced to keep the Patient player close to themselves.
