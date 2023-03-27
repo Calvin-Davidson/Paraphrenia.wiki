@@ -1,3 +1,5 @@
+[Home](https://github.com/Calvin-Davidson/Paraphrenia/wiki)
+
 Git Workflow for Ma Mock Exam 2023.
 
 ![workflow](https://user-images.githubusercontent.com/34209869/219022095-46cc4503-76dc-40da-89e6-e58e6f592773.PNG)
