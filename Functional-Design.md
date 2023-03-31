@@ -31,11 +31,13 @@ The Nurse player is the one with the freedom of movement, so we had to figure ou
 We decided we wanted to implement a driving force or time limit to keep the players on the move and to force them to continue solving the puzzles. We decided to turn this driving force into a source of information and story to solve multiple problems at the same time. This takes form as a ghost that roams the building and leaves evidences that the players can use to solve the puzzles, while at the same time presenting a threat to the players.
 
 ## Puzzles
+
 For puzzles our concepts were heavily inspired by escape rooms. Escape room puzzles require critical thinking skills and good communication. This is ideal for the goals of the game. Puzzles will either grant access to a new area by awarding a key, or will contain a clue for the next puzzle. Puzzle concepts we have so far include:
 * Inserting a certain floppy disk into a PC to obtain a password to a door.
 * Finding a key to a under a rug that the ghost moved, which allows the players to open a locked door.
 * Find a Vodoo Doll with a pin pushed into its leg. Nearby is a dead body. In the body's pants pocket is a clue.
 * There is a board with a few notes. The patient can see one highlighted, and must communicate that to the Nurse so the nurse can read that note and gain another clue.
+* To enter the directions office you need a pin-code, the patient-player can see the keycode displayed on different papers on the wall. He needs to communicate to the nurse what the code is after which the nurse can insert it and enter the room.
 
 ## Multiplayer system
 As this game is co-op, we had to choose between various options for multiplayer. Because we want to limit what information can be exchanged between the players, we decided that we do not want to use split screen / local multiplayer systems, as the players could simply watch each other's screens. Instead, we will have the ability for the players to connect with each other online through a server.
