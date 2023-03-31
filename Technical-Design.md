@@ -31,7 +31,7 @@ A second system will be a volume based trigger system, that can invoke UnityEven
 Lastly, all these rudamentary control scripts will be enabled or disabled through a master state manager script. This script will keep track of player progress, and make sure puzzles cannot be skipped / sequence broken.
 
 ## Multiplayer system
-For our multiplayer system we are prototyping various systems, all based on Unity's netcode. We are attempting P2P direct connections, but also a Proton server, but also a local host system so we can test multiplayer behavior on a single device. Our goal is to make a system that allows players to play without being forced to be on the same network.
+For our multiplayer system we are prototyping various systems, all based on Unity's netcode. We are attempting P2P direct connections, but also a Photon server, but also a local host system so we can test multiplayer behavior on a single device. Our goal is to make a system that allows players to play without being forced to be on the same network.
 
 ## Audio systems
 Audio is a key aspect for any good horror game. As such, we are designing a audio cue system that will be responsible for selecting the correct audio files to be played at the right times. For example, depending on the speed at which a door is being closed, a different sound effect may be selected to make a door being closed softly sound different from a door being slammed shut. This will be done through a scriptable object, which will have basic logic to pick from among an array of audio clips with different methods.
