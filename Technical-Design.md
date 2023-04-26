@@ -7,12 +7,12 @@ To ensure a proper realisation of the product, we designed all our technical sys
 # Technical design
 
 The technical design of this game can be split up in a few different parts:
-* Patient player
-* Nurse player
-* Ghost
-* Event scripting
-* Multiplayer system
-* Audio systems
+* [Patient player](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Technical-Design#patient-player)
+* [Nurse player](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Technical-Design#nurse-player)
+* [Ghost](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Technical-Design#ghost)
+* [Event scripting](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Technical-Design#event-scripting)
+* [Multiplayer system](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Technical-Design#multiplayer-system)
+* [Audio systems](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Technical-Design#event-scripting)
 
 ## Patient player
 The patient player does not have any inherent player movement system. What it does have is a basic camera controller which has limited yaw and pitch inputs, as well as the ability to press certain buttons to have the character nod, shake their head, lean into preset directions, or scream to get the other player's attention.
