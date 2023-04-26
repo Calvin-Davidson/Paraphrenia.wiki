@@ -29,8 +29,8 @@ The ghost has a simple AI that drives its actions. It walks around the map rando
 
 **Searching:** This state makes the enemy spin in a random direction, left or right and looks for the player if the player is no longer around the enemy and not within sight it will switch back to the Roaming state.
 
-<img width="496" alt="image" src="https://user-images.githubusercontent.com/53999981/234538534-a6f342ed-db93-4ed9-a66f-6a10bdfddec8.png">
-<img width="496" alt="image" src="https://user-images.githubusercontent.com/53999981/234538559-6af92e44-fab0-4901-99e3-e12317d044fc.png">
+<img width="396" alt="image" src="https://user-images.githubusercontent.com/53999981/234538534-a6f342ed-db93-4ed9-a66f-6a10bdfddec8.png">
+<img width="396" alt="image" src="https://user-images.githubusercontent.com/53999981/234538559-6af92e44-fab0-4901-99e3-e12317d044fc.png">
 
 
 ## Event scripting
