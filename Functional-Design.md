@@ -13,11 +13,11 @@ Our team came up with a Horror game concept for the client:
 # Functional design
 
 The functional design of this game can be split up in a few different parts:
-* Patient player
-* Nurse player
-* Ghost
-* Puzzles
-* Multiplayer system
+* [Patient player](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Functional-Design/#patient-player)
+* [Nurse player](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Functional-Design/#nurse-player)
+* [Ghost](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Functional-Design/#ghost)
+* [Puzzles](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Functional-Design/#puzzles)
+* [Multiplayer system](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Functional-Design/#puzzles)
 
 ## Patient player
 In our original concept we wanted one player to be able to obtain information the other player could not, but be limited in the ability to act on that information. We decided to do this by limiting the Patient's ability to move and communicate. This takes form in the Patient player being restrained into a wheelchair that they cannot move themselves, and giving them only basic body motions to use for communication, while the Nurse players gains text communication.
