@@ -21,7 +21,17 @@ The patient player does not have any inherent player movement system. What it do
 The nurse player has basic movement which includes a player and camera controller. The camera has a simple pitch limit. The Nurse also has the ability to pick up the Patient's wheel chair. To simplify development, we simply merge the rigidbodies of the two players during movement. Lastly, the Nurse gets chat input to communicate with the Patient.
 
 ## Ghost
-The ghost has a simple AI that drives its actions. Based on trigger volumes, we can drive where it can and cannot roam, and/or force it to do certain actions we want it to perform so it provides the information the players need to solve the puzzles.
+The ghost has a simple AI that drives its actions. It walks around the map randomly based on which doors the player opened, it has 3 states, roaming, following and searching. 
+
+**Roaming:** Walks around the map randomly waiting for the player to get in sight for 1 second. after which it changes to the following state 
+
+**Following:** When in this state it will move to the last position it's seen the player, this makes it so it knows exactly where the player is till he breaks line of sight. When it reaches the last know positions and does not see the player it will move to searching state.
+
+**Searching:** This state makes the enemy spin in a random direction, left or right and looks for the player if the player is no longer around the enemy and not within sight it will switch back to the Roaming state.
+
+<img width="496" alt="image" src="https://user-images.githubusercontent.com/53999981/234538534-a6f342ed-db93-4ed9-a66f-6a10bdfddec8.png">
+<img width="496" alt="image" src="https://user-images.githubusercontent.com/53999981/234538559-6af92e44-fab0-4901-99e3-e12317d044fc.png">
+
 
 ## Event scripting
 We will be building basic systems that allows us to script behavior at a very high level within our level design. One example is our timer script. This script simply alternates between an on and off state, with random minimum and maximum delays between each switch. When switching states, the script calls an UnityEvent that can drive other behavior. This script will be used to randomly open or close doors, or to make lights flicker.
