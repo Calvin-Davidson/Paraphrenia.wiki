@@ -1,6 +1,13 @@
 ## Sprint 2 product.
 
-The following tests are not intended to review the game's complete game-trough but only the systems for the Enemy/Ghost.
+The following tests are not intended to review the game's complete game through but only the systems for the Enemy/Ghost.
+The results of this test can be found [here](https://docs.google.com/spreadsheets/d/17n8MRGzwMh7b9EyRVOZDjPirAdVaIls-s4ABFMLwmf0/edit?usp=sharing)
+
+### Conclusion
+
+-
+
+### Links
 
 https://youtu.be/XLKw3FeYupQ
 
