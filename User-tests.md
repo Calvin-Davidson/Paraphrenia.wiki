@@ -11,7 +11,8 @@ This means the nurse can solve the puzzles by using the patient and has to liste
 
 **Some small improvements we can make based on the feedback**
 - Puzzles should be clear.
-   - Big number on the door which only the patient can see makes the pad-lock more logical
+   - Big number on the door which only the patient can see makes the pad-lock more logical. This should be the first obstacle in the game so it shows that both players see different things.
+
 - Interacting with objects is difficult. we need a cross-air
 - Eye-switch should be a toggle as they don't want to keep holding space.
 - eye-switching should be punished, the ghost knows your location.
