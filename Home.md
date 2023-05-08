@@ -1,7 +1,7 @@
 # Paraphrenia Roadmap
 * [Trello/Planning](https://trello.com/b/w60wkKSU/examen-paraphrenia)
 * Sprint restrospectives
-* Testing results
+* [Testing results](https://github.com/Calvin-Davidson/Paraphrenia/wiki/User-tests)
 
 # Paraphrenia Design Documents
 * [Concepts](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Concepts)
