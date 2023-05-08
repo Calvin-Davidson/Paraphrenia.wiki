@@ -18,9 +18,6 @@ This means the nurse can solve the puzzles by using the patient and has to liste
 - eye-switching should be punished, the ghost knows your location.
 - enemy search radius should be smaller
 
-### Clips of interest
-
-
 ### Links
 
 https://youtu.be/XLKw3FeYupQ
