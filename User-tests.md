@@ -18,6 +18,13 @@ This means the nurse can solve the puzzles by using the patient and has to liste
 - eye-switching should be punished, the ghost knows your location.
 - enemy search radius should be smaller
 
+### Clips of interest
+[1:12 / 1:48](https://youtu.be/XLKw3FeYupQ?t=74), We really like this part as it shows how they communicate and try to escape from the ghost.
+
+[1:39 / 1:49](https://youtu.be/YzievbJjjKo?t=99), Here you can clearly see they try to communicate but as the nurse does not have the ability to see the ghost it's really hard to know what you need to do, the patient player scream that they have to get away but the other person panicked. Interestingly enough they liked this version the most. 
+
+[5:01 / 6:43](https://youtu.be/LL7-wMhMBn0?t=301), The main issue present here is that it's unclear when you can interact and how you interact. While stated in the main menu that the interaction button is **E** they still struggled with it. How can we make it clear when button you need to press and when you can press it to interact with objects?
+
 ### Links
 
 https://youtu.be/XLKw3FeYupQ
