@@ -5,11 +5,9 @@ On the 8th of May we performed an user test to process feedback we received duri
 The following tests are not intended to review the game's complete game through but only the systems for the Enemy/Ghost.
 The results of this test can be found [here](https://docs.google.com/spreadsheets/d/17n8MRGzwMh7b9EyRVOZDjPirAdVaIls-s4ABFMLwmf0/edit?usp=sharing)
 
-### Conclusion
+### Testing Conclusion
 
-After testing it was clear that variant 3 works best, Which is where we keep the "eye-switch" ability from the patient, but removing the nurse player's ability to see or hear the ghost. 
-This means the nurse is reliant on the patient completely to evade the ghost. 
-
+After testing it was clear that variant 3 was prefferred by the players, despite us suspecting variant 1 would perform better. Variant 3 kept the "eye-switch" ability from the patient, but removed the nurse player's ability to see or hear the ghost. This means the nurse is reliant on the patient completely to evade the ghost. 
 
 **Some small improvements we can make based on the feedback**
 - Puzzles should be more clear. Players must be able to recognize immediately that the information provided to each player is different, and that they need to communicate.
