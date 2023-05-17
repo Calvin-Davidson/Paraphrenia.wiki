@@ -11,17 +11,16 @@ The client this project is being developed for is Linx Interactive. This company
 
 ### Additional requirements within the context of our game
 * Online multiplayer
-* Prove implementation of voice chat possible
 
 # Finalized functional concept
 
 Our team came up with a Horror game concept for the client:
 
-"Paraphrenia is played online, with two players. Both players play a different role in the game. The first player plays a Mental Health Patient, called Edith Hall. The patient is restrained in a wheelchair and cannot speak. Instead, they can communicate through the use of basic body motion, like nodding, shaking their head, or leaning in certain directions. The Patient can see paranormal activity, which they must communicate to the second player in order to solve puzzles. The second player plays a Nurse. The nurse can move the wheelchair around and ask the patient questions through in-game chat, though they can also walk around alone. Through interpreting the Patient's limited responses on their questions, the Nurse must attempt to solve puzzles."
+"Paraphrenia is played online, with two players. Both players play a different role in the game. The first player plays a Mental Health Patient, called Edith Hall. The patient is restrained in a wheelchair. The Patient has the ability to look through the ghost's eyes and can see paranormal activity, which they must communicate to the second player in order to solve puzzles. The second player plays a Nurse. The nurse can move the wheelchair around and ask the patient questions through "in-game" chat, though they can also walk around alone. The players need to communicate with each other to solve the various puzzles found in the Psych ward."
 
 # Functional design
 
-The functional design of this game can be split up in a few different parts:
+The functional design of this game can be split up into a few different parts:
 * [Patient player](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Functional-Design/#patient-player)
 * [Nurse player](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Functional-Design/#nurse-player)
 * [Ghost](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Functional-Design/#ghost)
@@ -29,13 +28,19 @@ The functional design of this game can be split up in a few different parts:
 * [Multiplayer system](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Functional-Design/#puzzles)
 
 ## Patient player
-In our original concept we wanted one player to be able to obtain information the other player could not, but be limited in the ability to act on that information. We decided to do this by limiting the Patient's ability to move and communicate. This takes form in the Patient player being restrained into a wheelchair that they cannot move themselves, and giving them only basic body motions to use for communication, while the Nurse players gains text communication.
+In our original concept, we wanted one player to be able to obtain information the other player could not, but be limited in the ability to act on that information. We decided to do this by limiting the Patient's ability to move and communicate. This takes form in the Patient player being restrained into a wheelchair so that they cannot move themselves, and giving them only basic body motions to use for communication, while the Nurse players gains text communication. After some testing, we decided that this would be too boring for the patient player and reworked it so he has the ability to speak and a [special ability](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Functional-Design/eye-switch-ability) where he can look trough the eyes of the monster.
 
 ## Nurse player
 The Nurse player is the one with the freedom of movement, so we had to figure out how to keep the players together. By limiting the information the Nurse can obtain in the puzzles, the Nurse becomes forced to keep the Patient player close to themselves. The nurse can do this by moving the wheelchair that the patient is restrained into. The Nurse can do so by interacting with the wheelchair. Other than that, the Nurse can also use text chat to communicate with the Patient, and the Nurse can pick up items related to puzzle elements.
 
 ## Ghost
-We decided we wanted to implement a driving force or time limit to keep the players on the move and to force them to continue solving the puzzles. We decided to turn this driving force into a source of information and story to solve multiple problems at the same time. This takes form as a ghost that roams the building and leaves evidences that the players can use to solve the puzzles, while at the same time presenting a threat to the players.
+We decided we wanted to implement a driving force or time limit to keep the players on the move and to force them to continue solving the puzzles. We decided to turn this driving force into a source of information and story to solve multiple problems at the same time. This takes form as a ghost that roams the building and leaves evidence that the players can use to solve the puzzles, while at the same time presenting a threat to the players.
+
+## Eye switch ability
+The first concept of the eye-switching ability was that the patient can freely switch between eyes. After pitching and showing the mechanic to the customer he found the mechanic too complex and said it remove's scariness from the game as you can continuously see through the enemy's eyes. 
+
+After some further brainstorming and [UserTesting](https://github.com/Calvin-Davidson/Paraphrenia/wiki/User-tests#user-test-1). We found that most players did like the ability but found it to be "overpowered". The changes we decided to make was to limit the amount of time you can look trough the enemies eye's, after you reached the limit you will be forced out and the enemy knows your exact location. There is also a cooldown of around 30 seconds so you can not continuously switch back and ford. 
+
 
 ## Puzzles
 
@@ -45,6 +50,10 @@ For puzzles our concepts were heavily inspired by escape rooms. Escape room puzz
 * Find a Vodoo Doll with a pin pushed into its leg. Nearby is a dead body. In the body's pants pocket is a clue.
 * There is a board with a few notes. The patient can see one highlighted, and must communicate that to the Nurse so the nurse can read that note and gain another clue.
 * To enter the directions office you need a pin-code, the patient-player can see the keycode displayed on different papers on the wall. He needs to communicate to the nurse what the code is after which the nurse can insert it and enter the room.
+
+## Story
+* Phone rings, but cut's to voice-mail. Someone is talking about regretting what they did and how they should turn themself in before it's to-late. Phone cuts off.
+* Surgery room, the room is hidden behind a bookcase in the office room. The room was used for all kinds of illegal experiments which where used to make money for the psych ward. 
 
 ## Multiplayer system
 As this game is co-op, we had to choose between various options for multiplayer. Because we want to limit what information can be exchanged between the players, we decided that we do not want to use split screen / local multiplayer systems, as the players could simply watch each other's screens. Instead, we will have the ability for the players to connect with each other online through a server.
