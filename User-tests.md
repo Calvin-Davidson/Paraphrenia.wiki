@@ -1,4 +1,4 @@
-## Sprint 2 end-product.
+## User test 1.
 
 On the 8th of May we performed an user test to process feedback we received during the second sprint review. In the review it was suggested to change certain mechanics related to seeing and locating the AI enemy in our game. To test this, 3 variants of the game were created, and playtesters played each variant before giving feedback on their experience.
 
