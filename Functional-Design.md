@@ -4,6 +4,15 @@
 
 The client this project is being developed for is Linx Interactive. This company requested a co-op game with asymmetrical gameplay. This game could be played on any platform, with complete creative freedom for our team.
 
+### Hard requirements
+* 2 or more players
+* Co-op only, no player vs player
+* Game cannot be completed solo
+
+### Additional requirements within the context of our game
+* Online multiplayer
+* Prove implementation of voice chat possible
+
 # Finalized functional concept
 
 Our team came up with a Horror game concept for the client:
