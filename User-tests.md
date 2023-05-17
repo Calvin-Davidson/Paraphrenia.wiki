@@ -45,10 +45,10 @@ https://youtu.be/A7V4wDS3Pws
 
 https://youtu.be/Z5N3-TuAfjg
 
-https://www.youtube.com/watch?v=GMsfIpdIkbk
+https://youtu.be/GMsfIpdIkbk
 
-https://www.youtube.com/watch?v=kA4PEazTQh0
+https://youtu.be/kA4PEazTQh0
 
-https://www.youtube.com/watch?v=bKBQkhLaUcI
+https://youtu.be/bKBQkhLaUcI
 
-https://www.youtube.com/watch?v=VD17to_9dnM
+https://youtu.be/VD17to_9dnM
