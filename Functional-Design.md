@@ -41,6 +41,14 @@ The first concept of the eye-switching ability was that the patient can freely s
 
 After some further brainstorming and [UserTesting](https://github.com/Calvin-Davidson/Paraphrenia/wiki/User-tests#user-test-1). We found that most players did like the ability but found it to be "overpowered". The changes we decided to make was to limit the amount of time you can look trough the enemies eye's, after you reached the limit you will be forced out and the enemy knows your exact location. There is also a cooldown of around 30 seconds so you can not continuously switch back and ford. 
 
+## Level design
+
+<img width="396" alt="image" src="https://user-images.githubusercontent.com/53999981/234538559-6af92e44-fab0-4901-99e3-e12317d044fc.png">
+
+![KeyCard-Design](https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/0da6b91a-79c7-4d3d-bdff-34106b5d687a)
+![KeyCard-Design-2](https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/fd55d64b-46d1-44cc-8edc-2c1ef4f73db4)
+![T_MapDesign](https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/373482ee-5aa0-4d0f-8fa4-c396e056cb3d)
+
 
 ## Puzzles
 
@@ -57,3 +65,4 @@ As this game is co-op, we had to choose between various options for multiplayer.
 For networking itself, we want it to be easy to start a server or join one. The player should not be bother with getting eachothers IP or port forwarding. 
 
 After joining the server or starting one we don't want fixed characters, the player should still be able to decide who plays as which character before starting the game. Once in game this should not be changable. 
+![T_MapDesign](https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/0b3171b9-b50c-4031-9213-33f4cbb73d53)
