@@ -43,12 +43,18 @@ After some further brainstorming and [UserTesting](https://github.com/Calvin-Dav
 
 ## Level design
 
-<img width="396" alt="image" src="https://user-images.githubusercontent.com/53999981/234538559-6af92e44-fab0-4901-99e3-e12317d044fc.png">
+#### Initial level layout
 
-![KeyCard-Design](https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/0da6b91a-79c7-4d3d-bdff-34106b5d687a)
-![KeyCard-Design-2](https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/fd55d64b-46d1-44cc-8edc-2c1ef4f73db4)
-![T_MapDesign](https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/373482ee-5aa0-4d0f-8fa4-c396e056cb3d)
+<img width="600" alt="image" src="https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/373482ee-5aa0-4d0f-8fa4-c396e056cb3d.png">
 
+The design went over 3 iterations, where with the first option we felt that only needing to find 1 keycard would be too easy, after splitting it up into 2 keycards we had more options but did not want the player to have to search everywhere. So there are 3 keycards in total, and you only need to find the first one. And the second and third keycards do the same thing. 
+
+<img width="396" alt="image" src="https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/0da6b91a-79c7-4d3d-bdff-34106b5d687a.png">
+<img width="396" alt="image" src="https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/fd55d64b-46d1-44cc-8edc-2c1ef4f73db4.png">
+
+Making these changes gave us the final level design for the keycard which looks something like this:
+
+<img width="396" alt="image" src="https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/d140800c-a19e-4c88-b128-9930d6e02ccc.png">
 
 ## Puzzles
 
@@ -65,4 +71,3 @@ As this game is co-op, we had to choose between various options for multiplayer.
 For networking itself, we want it to be easy to start a server or join one. The player should not be bother with getting eachothers IP or port forwarding. 
 
 After joining the server or starting one we don't want fixed characters, the player should still be able to decide who plays as which character before starting the game. Once in game this should not be changable. 
-![T_MapDesign](https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/0b3171b9-b50c-4031-9213-33f4cbb73d53)
