@@ -64,6 +64,8 @@ For puzzles our concepts were heavily inspired by escape rooms. Escape room puzz
 * Find a Vodoo Doll with a pin pushed into its leg. Nearby is a dead body. In the body's pants pocket is a clue.
 * There is a board with a few notes. The patient can see one highlighted, and must communicate that to the Nurse so the nurse can read that note and gain another clue.
 * To enter the directions office you need a pin-code, the patient-player can see the keycode displayed on different papers on the wall. He needs to communicate to the nurse what the code is after which the nurse can insert it and enter the room.
+* Simon says like puzzle where you need to follow a certain pattern, where the patient can see the pattern and the nurse can apply the pattern into the puzzle.
+* Secret passage behind a bookcase, where you must interact with a book.
 
 ## Multiplayer system
 As this game is co-op, we had to choose between various options for multiplayer. Because we want to limit what information can be exchanged between the players, we decided that we do not want to use split screen / local multiplayer systems, as the players could simply watch each other's screens. Instead, we will have the ability for the players to connect with each other online through a server.
