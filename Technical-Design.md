@@ -32,6 +32,8 @@ The ghost has a simple AI that drives its actions. It walks around the map rando
 <img width="396" alt="image" src="https://user-images.githubusercontent.com/53999981/234538534-a6f342ed-db93-4ed9-a66f-6a10bdfddec8.png">
 <img width="396" alt="image" src="https://user-images.githubusercontent.com/53999981/234538559-6af92e44-fab0-4901-99e3-e12317d044fc.png">
 
+When testing the enemy, we had to visualize what it can see. We could not simply create a colored pie shape for its line of sight, as it would go through walls. Instead, we had to create a more dynamic solution, with a procedural mesh. This mesh is created through a dedicated algorithm. This algorithm casts rays in a fan-like pattern within the pie slice of the field of view. If there is a long distance between two of the rays, it concludes there must be a mesh corner between those two rays. It casts a few more rays, splitting the area between the initial two rays in half with every iteration, until it finds the mesh corner, and marks it. This way, the procedural mesh can maintain a low poly count while having a high accuracy towards staying true to the shape of what the enemy can actually see.
+
 
 ## Event scripting
 We will be building basic systems that allow us to script behavior at a very high level within our level design. One example is our timer script. This script simply alternates between an on and off state, with random minimum and maximum delays between each switch. When switching states, the script calls an UnityEvent that can drive other behavior. This script will be used to randomly open or close doors or to make lights flicker.
