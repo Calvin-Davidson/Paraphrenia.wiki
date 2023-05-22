@@ -25,9 +25,9 @@ The ghost has a simple AI that drives its actions. It walks around the map rando
 
 **Roaming:** Walks around the map randomly waiting for the player to get in sight for 1 second. after which it changes to the following state 
 
-**Following:** When in this state it will move to the last position it's seen the player, this makes it so it knows exactly where the player is till he breaks the line of sight. When it reaches the last know positions and does not see the player it will move to search state.
+**Following:** When in this state it will move to the last position it's seen the player, this makes it so it knows exactly where the player is untill line of sight is broken. When it reaches the last known position and does not see the player it will move to the search state.
 
-**Searching:** This state makes the enemy spin in a random direction, left or right, and looks for the player if the player is no longer around the enemy and not within sight it will switch back to the Roaming state.
+**Searching:** This state makes the enemy spin in a random direction, left or right, and look for the player. If the enemy sees the player this way it will go back to following, and if the enemy does not see the player, it will return to roaming after a certain duration.
 
 <img width="396" alt="image" src="https://user-images.githubusercontent.com/53999981/234538534-a6f342ed-db93-4ed9-a66f-6a10bdfddec8.png">
 <img width="396" alt="image" src="https://user-images.githubusercontent.com/53999981/234538559-6af92e44-fab0-4901-99e3-e12317d044fc.png">
