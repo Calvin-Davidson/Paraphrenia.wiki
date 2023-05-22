@@ -68,6 +68,6 @@ For puzzles our concepts were heavily inspired by escape rooms. Escape room puzz
 ## Multiplayer system
 As this game is co-op, we had to choose between various options for multiplayer. Because we want to limit what information can be exchanged between the players, we decided that we do not want to use split screen / local multiplayer systems, as the players could simply watch each other's screens. Instead, we will have the ability for the players to connect with each other online through a server.
 
-For networking itself, we want it to be easy to start a server or join one. The player should not be bother with getting eachothers IP or port forwarding. 
+For networking itself, we want it to be easy to start a server or join one. The player should not be bother with getting eachothers IP or port forwarding, instead working with simple lobby codes.
 
 After joining the server or starting one we don't want fixed characters, the player should still be able to decide who plays as which character before starting the game. Once in game this should not be changable. 
