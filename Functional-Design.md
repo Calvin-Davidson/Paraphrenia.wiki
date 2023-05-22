@@ -39,7 +39,7 @@ We decided we wanted to implement a driving force or time limit to keep the play
 ## Eye switch ability
 The first concept of the eye-switching ability was that the patient can freely switch between eyes. After pitching and showing the mechanic to the customer he found the mechanic too complex and said it remove's scariness from the game as you can continuously see through the enemy's eyes. 
 
-After some further brainstorming and [UserTesting](https://github.com/Calvin-Davidson/Paraphrenia/wiki/User-tests#user-test-1). We found that most players did like the ability but found it to be "overpowered". The changes we decided to make was to limit the amount of time you can look trough the enemies eye's, after you reached the limit you will be forced out and the enemy knows your exact location. There is also a cooldown of around 30 seconds so you can not continuously switch back and ford. 
+After some further brainstorming and [user testing](https://github.com/Calvin-Davidson/Paraphrenia/wiki/User-tests#user-test-1). We found that most players did like the ability but found it to be "overpowered". The changes we decided to make was to limit the amount of time you can look trough the enemies eye's, after you reached the limit you will be forced out and the enemy knows your exact location. There is also a cooldown of around 30 seconds so you can not continuously switch back and ford. 
 
 ## Level design
 
