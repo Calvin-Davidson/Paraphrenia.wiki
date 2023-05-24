@@ -55,6 +55,16 @@ due to technical limitations in the development environment, we are using 2 tran
 
 **NetCodeTransport** is used for testing on 1 device as we don't require an outside connection.
 
+### Player movement/grabbing.
+As the nurse player is the only player that's able to move he owns both the Wheelchair and the Nurse object. The wheelchair camera is however owned by the wheelchair player.
+
+Our first approach to grabbing was to simply change the wheelchair parent so it would be a child of the nurse. While this works it brings a lot of issues due to only the server being able to change ownership. This means that when the non-server client tries to pick-up it first has to request the ownership change and then wait for the server to change the ownership. This made the wheelchair feel very unresponsive to the non-server client.
+
+To work around this issue/bug we reworked the Wheelchair.cs script to get the previous rotation and position of the nurse and simply move whenever the nurse moves, the rotation is done using RotateAround so it still rotates around the pivot point. This gives much better results as the nurse-player does not need to request the parenting change.
+
+
+
+
 ### Networked components and utils
 **NetworkedObjectVisibility**
 
