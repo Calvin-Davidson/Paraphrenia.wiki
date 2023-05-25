@@ -130,3 +130,8 @@ Certain objects such as the 2 players and the enemyAI require complex state mana
 The character controller is used for absolute needs such as movement, The AudioController, and AnimationController can read properties from the CharacterController to decide which animation state to change or what sound to play.
 
 <img width="720" alt="image" src="https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/9c42bf77-506a-4b30-9293-2550a2966d35.png">
+
+## Input
+For our game we decided to use the old input system, since we are building a prototype that will only support a keyboard and mouse it will be the easiest and quickest to implement.
+
+If the game is fun to play and would be developed further we recommend changing the input system to unity's new one. As this one supports more devices and allows for more abstract input-connecting.  
