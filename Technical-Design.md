@@ -112,3 +112,6 @@ This object does not have any settings, the only thing it does is enable or disa
 
 ## Audio systems
 Audio is a key aspect of any good horror game. As such, we are designing an audio cue system that will be responsible for selecting the correct audio files to be played at the right times. For example, depending on the speed at which a door is being closed, a different sound effect may be selected to make a door being closed softly sound different from a door being slammed shut. This will be done through a scriptable object, which will have basic logic to pick from among an array of audio clips with different methods.
+
+## Animations 
+#### Todo ~ Calvin
