@@ -90,6 +90,17 @@ Called is invoked on both the server and the client
 
 <img width="301" alt="image" src="https://user-images.githubusercontent.com/53999981/234531872-8824bb34-1dea-4b74-ac8c-3d36f8d5c9dc.png">
 
+#### Latency
+For networked games latency is important, The networked event can be called on both the server and client depending on the permission it has.
+When invoking a networked event on the server we can directly send the data to all clients where as the client has first send it to the server which can then relay it to all clients. 
+
+This system does not currently support instant callback for the client invoking. If t
+
+<img width="720" alt="image" src="https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/6159f28c-4cdc-478b-a016-ded3b2b06624.png">
+
+<img width="720" alt="image" src="https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/eb179a8f-d934-4a63-ac4c-f68db9e64531.png">
+
+
 
 **NetworkedSceneLoader**
 
@@ -113,5 +124,9 @@ This object does not have any settings, the only thing it does is enable or disa
 ## Audio systems
 Audio is a key aspect of any good horror game. As such, we are designing an audio cue system that will be responsible for selecting the correct audio files to be played at the right times. For example, depending on the speed at which a door is being closed, a different sound effect may be selected to make a door being closed softly sound different from a door being slammed shut. This will be done through a scriptable object, which will have basic logic to pick from among an array of audio clips with different methods.
 
-## Animations 
-#### Todo ~ Calvin
+## Complex objects/entities
+Certain objects such as the 2 players and the enemyAI require complex state management, we decided to split the logic into different controllers such as an AnimationController, AudioController, and the CharacterController itself.
+
+The character controller is used for absolute needs such as movement, The AudioController, and AnimationController can read properties from the CharacterController to decide which animation state to change or what sound to play.
+
+<img width="720" alt="image" src="https://github.com/Calvin-Davidson/Paraphrenia/assets/53999981/9c42bf77-506a-4b30-9293-2550a2966d35.png">
