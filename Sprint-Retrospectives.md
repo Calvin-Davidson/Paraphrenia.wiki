@@ -34,7 +34,7 @@ Unreal Engine was not an option for us due to the specializations of our team. W
 
 ### Plugins
 
-For Unity, the free multiplayer systems are simply not sufficient for a game like Paraphrenia. We need a paid plugin to improve the quality and stability of multiplayer. The same applies to voice chat. Unity does not support good voice chat for free. There is only a paid plugin.
+For Unity, the free multiplayer systems are simply not sufficient for a game like Paraphrenia, although our experience may have been different because we did not have access to proper wifi connections. The IT team of our college did not allow us to use the normal wifi network for our multiplayer systems, forcing us to rely to unstable mobile phone hotspots. We may have had a better experience if we had the paid multiplayer plugin. The same applies to voice chat. Unity does not support good voice chat for free. There is a paid plugin that would have improved it.
 
 ### Product scope
 
