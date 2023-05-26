@@ -15,3 +15,27 @@ Our main feedback points:
 * Patient abilities too complex
 * Not enough tutorials
 * Easy to get lost in the level without anything giving directions
+
+# Sprint 3
+
+During sprint 3, we fixed the drastic majority of issues in sprint 2. We playtested, and made adjustments accordingly. However, due to shorter work times than expected due to sudden days off, we did not have enough time to finish everything. Some of our changes were also interpreted differently between client and development team.
+
+Our main feedback points:
+* Be careful about your vision, and sticking to it
+* Some details were missing
+
+# Post Mortem
+
+Looking back at the project, some of the decisions we made within the context of our team and budget would have been different if we had different team members or budget. We also overscoped.
+
+### Unreal Engine
+
+Unreal Engine was not an option for us due to the specializations of our team. We were all experienced with Unity, but not with Unreal, which is why we chose Unity. However, looking at the project, Unreal would have been a better choice. Not only does Unreal handle high visual fidelity better, it also has better built in multiplayer systems.
+
+### Plugins
+
+For Unity, the free multiplayer systems are simply not sufficient for a game like Paraphrenia. We need a paid plugin to improve the quality and stability of multiplayer. The same applies to voice chat. Unity does not support good voice chat for free. There is only a paid plugin.
+
+### Product scope
+
+Our product scope was simply too big. We built what basically equates to a 15 week project within 9 weeks. This led to a lack of polishing and details.
