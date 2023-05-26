@@ -1,20 +1,47 @@
 ### 21-03-2023
 
 #### Calvin:
+**StandUp**
+
 Ik ga straks naar school voor examen, daarna wil ik kijken net networking opzetten
 
+**StandDown:**
+
+Imported Netcode en basic broadcasting system
+
 #### Ingmar:
+**StandUp**
 Ik ga aan wat audio editing setups bezig - Calvin maakt de github aan
 Ik zal ook kijken wanneer we antwoord krijgen op de mail
 
+**StandDown**
+Ik heb DAW onderzoek gedaan, audio pipeline doc gemaakt, en de soundtrack nagemaakt in de nieuwe DAW
+
 #### Eva:
+**StandUp:**
+
 Ik ga vandaag werken aan mijn onepage
 
+**StandDown:**
+Klaar met onepage
+
 #### Joost:
+**StandUp:**
+
 Ik ga nog een klein beetje aan mijn persoonlijke concept, daarna ook aan mijn onepage enzo
 
+**StandDown:**
+
+ik heb mijn concept af (was niet veel werk eigenlijk), mijn mock-up gemaakt (die gebruikt in de one-page), One-page is ook af en de Persona is af
+
 #### Sarenka:
+**StandUp**
+
 Ik ga vandaag werken aan mijn one page
+
+**StandDown**
+
+Ik heb vooral gewerkt aan mijn engels aangezien ik morgen een examen heb
 
 #### Anna:
 
