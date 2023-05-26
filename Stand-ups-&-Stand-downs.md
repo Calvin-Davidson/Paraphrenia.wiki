@@ -1,3 +1,8 @@
+Our daily stand-ups and stand-downs have been done trough discord, this is a representation of the stand-ups and stand-downs.
+
+We choose to use discord for the standup documentation as it's easy to read and everyone get's notified about who is doing what.
+
+
 ## 21-03-2023
 
 #### Eva
