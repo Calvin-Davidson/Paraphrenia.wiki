@@ -1,879 +1,791 @@
-### 21-03-2023
+## 21-03-2023
 
-#### Calvin:
-**StandUp**
+#### Eva
+- Worked on my onepage.
 
-Ik ga straks naar school voor examen, daarna wil ik kijken net networking opzetten
+#### Joost
+- Worked a bit on my personal concept.
+- Continued working on my onepage.
 
-**StandDown:**
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Attended school for exams.
+- Planning to set up networking.
 
-Imported Netcode en basic broadcasting system
+#### Catequil / Ingmar
+- Worked on audio editing setups.
+- Calvin created the GitHub.
+- Awaiting response to the email.
 
-#### Ingmar:
-**StandUp**
-Ik ga aan wat audio editing setups bezig - Calvin maakt de github aan
-Ik zal ook kijken wanneer we antwoord krijgen op de mail
+#### Sarenka
+- Worked on my one page.
 
-**StandDown**
-Ik heb DAW onderzoek gedaan, audio pipeline doc gemaakt, en de soundtrack nagemaakt in de nieuwe DAW
+## 22-03-2023
 
-#### Eva:
-**StandUp:**
+#### Anna
+- Work on my one-page and start developing my concept.
 
-Ik ga vandaag werken aan mijn onepage
+#### Joost
+- Work on mechanic sheet, moodboard, styleboard, and sketches.
 
-**StandDown:**
-Klaar met onepage
+#### Sophie
+- Begin working on my concept.
 
-#### Joost:
-**StandUp:**
+#### Eva
+- Work on my moodboard and styleboard.
 
-Ik ga nog een klein beetje aan mijn persoonlijke concept, daarna ook aan mijn onepage enzo
+#### Catequil / Ingmar
+- Finalize audio-related documents and collaborate with Calvin on other documentation.
+- Start render tests in Unity.
 
-**StandDown:**
+#### Sarenka
+- Work on my one page and concept.
 
-ik heb mijn concept af (was niet veel werk eigenlijk), mijn mock-up gemaakt (die gebruikt in de one-page), One-page is ook af en de Persona is af
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Explore a basic character movement script for the "nurse player?"
 
-#### Sarenka:
-**StandUp**
+## 23-03-2023
 
-Ik ga vandaag werken aan mijn one page
+#### Sarenka
+- Continuing to work on my concept.
 
-**StandDown**
+#### Catequil / Ingmar
+- Looking for audio source files.
+- Putting the soundtrack project files into the GitHub repo.
 
-Ik heb vooral gewerkt aan mijn engels aangezien ik morgen een examen heb
+#### Eva
+- Working on sketches and UI for my own concept.
 
-#### Anna:
+#### Joost
+- Working on my style guide and sketches.
 
-#### Sophie:
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Fixing the networking issue.
+- Continuing with the movement for the second player.
 
-### 22-03-2023
+#### Anna
+- Finishing my one-page today.
+- Continuing with sketches.
 
-#### Calvin:
-kijken naar een basic character movement script voor de "nurse player?"
+#### Sophie
+- Planning to complete my concept today.
 
-#### Ingmar:
-Ik ga de audio gerelateerde documenten afronden, en met calvin andere documentatie vastleggen. Verder ga ik beginnen met render tests in Unity
+## 24-03-2023
 
-#### Eva:
-Ik ga aan mijn moodboard n stijlboard
+#### Joost
+- Complete my sketches today to start working on the project.
 
-#### Joost:
-ik ga werken aan mijn mechanic sheet, moodboard, styleboard en de schetsen
+#### Eva
+- Finish my concept today to start the project next week.
 
-#### Sarenka:
-Ik ga werken aan mijn one page en concept
+#### Sophie
+- Work on multiple sketches today (uncertain if I'll finish) and take a look at the PBR shader.
 
-#### Anna:
-Ik ga vandaag mijn one-page maken en beginnen mn concept uit te werken
+#### Anna
+- Work on sketches today and continue with partial documentation.
 
-#### Sophie:
-ik ga vandaag aan mijn concept beginnen
+#### Catequil / Ingmar
+- Assist with online systems testing.
+- Create a technical design document.
+- Create a functional design document.
+- Create a readme.
 
+#### Sarenka
+- Continue working on documentation.
 
-### 23-03-2023
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Photon network testing.
+- Level loading.
+- Syncing player movement.
 
-#### Calvin:
-Ik ga kijken of ik de networking issue kan fixen en andere ga ik door met movement voor de 2de player
+## 27-03-2023
 
-#### Ingmar:
-Starting to look for audio source files, and gonna put the soundtrack project files into the github repo
+#### Joost
+- Continuing with my sketches.
 
-#### Eva:
-Ik ga aan schetsen en ui voor eigen concept
+#### Anna
+- Continuing with UI sketches and environment sketches.
 
-#### Joost:
-Ik ga aan mijn style guide en schetsen
+#### Sarenka
+- Continuing to work on my sketches and moodboard.
 
-#### Sarenka:
-ik ga verder werken aan mijn concept
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Continuing with syncing player positions/movement.
 
-#### Anna:
-Ik maak mijn one-page af vandaag en ga verder aan schetsen
+#### Eva
+- Working on character thumbnails/sketches.
 
-#### Sophie:
-ik wil vandaag mijn concept afmaken
+#### Sophie
+- Planning to finish my onepage in the morning and then work on fixing shaders.
 
-### 24-03-2023
+#### Catequil / Ingmar
+- Seeking clarification from a teacher about the specific documentation requirements for developers.
+- Continuing with the level event system.
 
-#### Calvin:
-Photon network testing
+## 28-03-2023
 
-Level loading
+#### Sophie
+- Working on my English presentation today for tomorrow.
 
-Syncing player movement
+#### Catequil / Ingmar
+- Expanding on the demo scene to turn it into an actual "playable" level.
 
-#### Ingmar:
-Ik ga helpen met online systemen testen, technisch design doc maken, functioneel design doc maken, en readme aanmaken
+#### Joost
+- Continuing with my sketches.
 
-#### Eva:
-ik ga vandaag mijn concept afmaken zodat ik volgende week kan beginnen met het project
+#### Eva
+- Continuing with sketches.
 
-#### Joost:
-Ik wil vandaag mijn schetsen af hebben zodat ik aan de slag kan met het project
+#### Anna
+- Continuing with sketches and creating persona today.
 
-#### Sarenka:
-Ik ga verder aan mijn documentatie
+#### Sarenka
+- Continuing to work on my sketches.
 
-#### Anna:
-ik ga vandaag schetsen maken en gedeeltelijk verder aan de documentatie
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Working on setting up per-player visibility.
 
-#### Sophie:
-ik ga vandaag aan veel schetsen werken (weet niet zeker of ik het afkrijg vandaag) en ff meekijken met de pbr shader!
+## 29-03-2023
 
-### 27-03-2023
+#### Sarenka
+- In the morning, working on my sketches.
+- In the afternoon, starting on an object.
 
-#### Calvin:
-verder met syncing player positions/movement
+#### Joost
+- Today, working on props for Ingmar.
+- Maybe creating a UI sketch.
+- Have ONV class.
 
-#### Ingmar:
-Ik ga bij een docent verduidelijking vragen wat wij als developers precies moeten documenteren. Daarna ga ik verder met het level event system
+#### Eva
+- In the morning, working on my KT1 documentation.
+- In the afternoon, creating decals.
 
-#### Eva:
-Ik ga aan character thumbnails/schetsen
+#### Anna
+- In the morning, continuing with documentation, UI, and sketches.
+- Two hours of ONV class.
+- In the afternoon, working from home and starting the blockout of the nurse.
 
-#### Joost:
-ik ga verder met mijn schetsen
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Currently working on player-screaming.
 
-#### Sarenka:
-Ik ga verder werken aan mijn schetsen en moodboard
+#### Catequil / Ingmar
+- Expanding the demo scene further.
+- Starting to add blockouts for props.
+- Concepting a first puzzle.
 
-#### Anna:
-Ik ga verder met UI schetsen en environmentschetsen
+## 30-03-2023
 
-#### Sophie:
-ik ga in de ochtend mijn onepage afmaken en daarna aan de shader fix werken
+#### Anna
+- Enemy sketches + uitwerken & visual sheet mechanics maken
 
-### 28-03-2023
+#### Eva
+- Verder aan decals
 
-#### Calvin:
-helemaal vergeten, ga bezig met het opzetten van per-player visibility
+#### Joost
+- UI schetsen en map layout voor paraphrenia
 
-#### Ingmar:
-I'll be expanding on the demo scene today to turn it into an actual "playable" level
+#### Sophie
+- Ik ga vandaag de onepage afmaken en opsturen
 
-#### Eva:
-Verder aan schetsen
+#### Catequil / Ingmar
+- Ik ga verder met audio systemen en het demolevel
 
-#### Joost:
-Ik ga weer verder aan mijn schetsen
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Bezig met networked triggerboxes
+- Main-menu improvements
 
-#### Sarenka:
-Ik ga verder werken aan mijn schetsen
+## 31-03-2023
 
-#### Anna:
-Ik ga verder aan schetsen en persona maken vandaag
+#### Anna
+- Enemy sketch uitwerken + keuzeproces documentatie afronden
+- Dan de mechanic sheet en de mock-up
 
-#### Sophie:
-ik ga werken aan mijn engels presentatie vandaag voor morgen
+#### Joost
+- Ik ga vandaag aan mijn engels presentatie voor volgende week en ik kan vast beginnen aan de wheelchair of een andere to-do.
 
-### 29-03-2023
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Ik ga verder met de blockout
 
-#### Calvin:
-Bezig met player-screaming
+#### Eva
+- Verder aan decals
 
-#### Ingmar:
-I'll be expanding the demo scene further, and start adding some blockouts for props. Will also be concepting a first puzzle.
+#### Catequil / Ingmar
+- Footstep audio
 
-#### Eva:
-ik ga in de ochtend werken aan mijn KT1 documentatie, in de middag nog wat decals maken
+## 03-04-2023
 
-#### Joost:
-ik ga vandaag werken aan wat props voor Ingmar, misschien nog een UI schets maken en ik heb les onv
+#### Catequil / Ingmar
+- Puzzle systems
 
-#### Sarenka:
-Ik ga in de ochtend werken aan mijn schetsen en in de middag beginnen aan een object
+#### Anna
+- KT1 afmaken
 
-#### Anna:
-Ik ga in de ochtend verder met documentatie, UI en schetsen. Dan twee uren les ONV,
-In de middag werk ik thuis en ga ik beginnen aan de blockout van de nurse
+#### Joost
+- Engels presentatie, als ik er aan toekom ook de wheelchair.
 
-#### Sophie:
+#### Eva
+- Aan KT1
 
-### 30-03-2023
+## 04-04-2023
 
-#### Calvin:
-Bezig met networked trigger boxes
+#### Eva
+- Ik ga vandaag verder met concepten
 
-Main-menu improvements
+#### Joost
+- Ik ga verder met de wheelchair (waarschijnlijk kom ik tot het texturen) en mijn engels presentatie oefenen
 
-#### Ingmar:
-Ik ga verder met audio systemen en het demolevel
+#### Sophie
+- Ik ga een begin maken aan de presentatie
 
-#### Eva:
-verder aan decals
+#### Sarenka
+- Ik ga de laatste dingen voor mijn documentatie af maken
 
-#### Joost:
-ui schetsen en map layout voor paraphrenia
+#### Catequil / Ingmar
+- Ik ga documentatie afronden en met Calvin de eerste puzzel afmaken
 
-#### Sarenka:
+#### Anna
+- Ik ga me vandaag voorbereiden op engels examen van morgen (also rijles)
 
-#### Anna:
-Enemy sketches + uitwerken & visual sheet mechanics maken
+## 05-04-2023
 
-#### Sophie:
-Ik ga vandaag de onepage afmaken en opsturen
+#### Joost
+- Ik ga de wheelchair texturen vandaag.
+- Ik heb mijn engels modeling examen en ONV aan het eind van de dag.
 
-### 31-03-2023
+#### Anna
+- Ik ga beginnen met de tweede conceptronde van de ghost (van Eva).
+- Ik ga me voorbereiden op Engels presentatie.
 
-#### Calvin:
-Ik ga verder met de blockout
+#### Sarenka
+- Ik ga werken aan het laatste voor KT1.
+- Dan ga ik verder aan ONV.
 
-#### Ingmar:
-Footstep audio
+#### Catequil / Ingmar
+- Ga samen met Sophie presentatie maken + videos van het project.
 
-#### Eva:
-Verder aan decals
+#### Sophie
+- Ik ga schetsen maken en aan de presentatie.
 
-#### Joost:
-Ik ga vandaag aan mijn engels presentatie voor volgende week en ik kan vast beginnen aan de wheelchair of een andere to-do. 
+#### Eva
+- Verder aan concepten.
 
-#### Sarenka:
+## 06-04-2023
 
-#### Anna:
-Enemy sketch uitwerken + keuzeproces documentatie afronden
-dan de mechanic sheet en de mock-up
+#### Joost
+- Keuzeprocess voor mijn eigen concept.
+- Verder aan de wheelchair textures.
 
-#### Sophie:
+#### Sophie
+- Hoef vandaag alleen nog mijn mockup af te maken voor KT1.
 
-### 03-04-2023
+#### Eva
+- Ik ga mijn KT1 documentatie afmaken.
 
-#### Calvin:
+#### Anna
+- Sprintreview + KT1 inleveren.
 
-#### Ingmar:
-Puzzle systems
+#### Catequil / Ingmar
+- Presentatie + retrospective + documentation.
 
-#### Eva:
-aan KT1
+## 11-04-2023
 
-#### Joost:
-Engels presentatie, als ik er aan toekom ook de wheelchair.
+#### Eva
+- Ik ga vandaag voornamelijk aan Engels.
 
-#### Sarenka:
+#### Catequil / Ingmar
+- Asset list maken voor sound effects.
 
-#### Anna:
-KT1 afmaken
+#### Sarenka
+- Ik ga bezig met de Trello en ga werken aan mijn verslag voor ONV.
 
-#### Sophie:
+#### Joost
+- Ik heb vandaag de wheelchair af en ga een nieuw model bouwen.
 
+#### Sophie
+- Ik maak een start aan het document voor de puzzels.
 
-### 04-04-2023
+#### Anna
+- Ik ben begonnen aan de sculpt voor de patient.
 
-#### Calvin:
+## 12-04-2023
 
-#### Ingmar:
-Ik ga documentatie afronden en met Calvin de eerste puzzel afmaken
+#### Joost
+- Ik ga vandaag aan het receptie bureau.
 
-#### Eva:
-Ik ga vandaag verder met concepten
+#### Eva
+- Ik ga aan Engels i.v.m examen.
 
-#### Joost:
-Ik ga verder met de wheelchair (waarschijnlijk kom ik tot het texturen) en mijn engels presentatie oefenen
+#### Joost
+- Ik ga vandaag aan het receptie bureau.
 
-#### Sarenka:
-Ik ga de laatste dingen voor mijn documentatie af maken
+#### Catequil / Ingmar
+- Finishing asset list for sound effects.
 
-#### Anna:
-ik ga me vandaag voorbereiden op engels examen van morgen (also rijles)
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Vergeten hehe
+- Network collision bug gefixed
+- Network grab gefixed
+- Begonnen met kijken naar audio solutions.
 
-#### Sophie:
-Ik ga een begin maken aan de presentatie
+#### Sarenka
+- Ik ga werken aan de computer asset.
 
-### 05-04-2023
+#### Sophie
+- Ik ging nog even kijken op de Trello (en daarna dat ik de musicbox ga maken xD).
 
-#### Calvin:
+## 13-04-2023
 
-#### Ingmar:
-Ga samen met Sophie presentatie maken + videos van het project
+#### Joost
+- Ik ga de receptie balie afmaken en aan mijn Nederlands examen voor maandag.
 
-#### Eva:
-verder aan concepten
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Verder met voice-chat research.
 
-#### Joost:
-ik ga de wheelchair texturen vandaag, ik heb mijn engels modeling examen en ONV aan het eind van de dag
+#### Sarenka
+- Ik ga verder werken aan de computer.
 
-#### Sarenka:
-Ik ga werken aan het laatste voor kt1 en dan ga ik verder aan onv
+#### Anna
+- Ik ga verder aan de enemy model.
 
-#### Anna:
-Ik ga beginnen met de tweede conceptronde van de ghost (van Eva) & voorbereiden op Engels presentatie 
+#### Sophie
+- Ik ga verder aan de music box.
 
-#### Sophie:
-ik ga schetsen maken en aan de presentatie
+#### Catequil / Ingmar
+- Map lighting + placeholder props + placing puzzle locations on the map.
 
-### 06-04-2023
+#### Eva
+- Ik ga werken aan environment concept art.
 
-#### Calvin:
+## 14-04-2023
 
-#### Ingmar:
-Presentatie + retrospective + documentation
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Filling in the main-scene using place-holders and working on the puzzels designed in:
+  [VAScript.md](https://github.com/Calvin-Davidson/Paraphrenia/blob/develop/SoundProjects/SoundEffects/VAScript.md).
 
-#### Eva:
-Ik ga mijn KT1 documentatie afmaken
+#### Sarenka
+- Ik ga vandaag proberen de computer af te maken.
 
-#### Joost:
-keuzeprocess voor mijn eigen concept, en verder aan de wheelchair textures
+#### Anna
+- Ik ga verder met de high poly sculpt van de enemy.
 
-#### Sarenka:
+#### Joost
+- Ik ga het bureau afmaken en aan mijn Nederlands werken.
 
-#### Anna:
-Sprintreview + KT1 inleveren
+#### Sophie
+- Ik ga verder met implementeren van de music box en een begin maken aan de breaker box.
 
-#### Sophie:
-hoef vandaag alleen nog mijn mockup af te maken voor kt1
+#### Eva
+- Ik ga verder met env concept art.
 
-### 11-04-2023
+## 17-04-2023
 
-#### Calvin:
+#### Eva
+- Ik ga voornamelijk aan mijn Nederlands werken. Hopelijk misschien env concept art afkrijgen.
 
-#### Ingmar:
-Asset list maken voor sound effects
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Ik ga verder met de verschillende levels opzetten en de map vulling.
 
-#### Eva:
-Ik ga vandaag voornamelijk aan engels
+#### Catequil / Ingmar
+- Ik ga verder met de voice chat systemen.
 
-#### Joost:
-ik heb vandaag de wheelchair af en ga een nieuw model bouwen
+#### Joost
+- Ik ga mijn Nederlands examen oefenen en werken aan het model en waarschijnlijk ook de textures van de kast voor de storage rooms.
 
-#### Sarenka:
-Ik ga bezig met de trello en ga werken aan mijn verslag voor ONV
+## 18-04-2023
 
-#### Anna:
-ik ben begonnen aan de sculpt voor de patient
+#### Joost
+- Ik ga aan de slag aan de office door. Om 13:15 heb ik rijles.
 
-#### Sophie:
-ik maak een start aan het document voor de puzzels
+#### Eva
+- Afmaken env concept art en kijken naar een andere decal.
 
-### 12-04-2023
+#### Catequil / Ingmar
+- Working on enemy AI.
 
-#### Calvin:
-network collision bug gefixed
-Network grab gefixed
+#### Sophie
+- Ik ga de cable box verder maken en hopelijk snel afkrijgen ;D.
 
-Begonnen met kijken naar audio soluties
-#### Ingmar:
-Finishing asset list for sound effects 
+## 19-04-2023
 
-#### Eva:
-Ik ga aan engels i.v.m examen
+#### Anna
+- Verder aan enemy sculpt en low poly export.
 
-#### Joost:
-ik ga vandaag aan het receptie bureau
+#### Joost
+- Office deur afmaken en nieuw object oppakken.
 
-#### Sarenka:
-Ik ga werken aan de computer asset
+#### Sophie
+- Ik ga een kleine fix voor de cable box doen en de push door maken. Als dit snel af is, kan ik daarna nog verder.
 
-#### Anna:
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Assets for electric room implemented.
 
-#### Sophie:
-ik ging nog even kijken op de trello (en daarna dat ik de musicbox ga maken xD)
+#### Catequil / Ingmar
+- Continuing AI work.
 
+#### Eva
+- Ga aan turn arounds for characters.
 
-### 13-04-2023
+## 20-04-2023
 
-#### Calvin:
-Verder met voice-chat research
+#### Anna
+- Verder aan enemy sculpt en werken aan clothing.
 
-#### Ingmar:
-Map lighting + placeholder props + placing puzzle locations on the map
+#### Sarenka
+- Verder werken aan assets.
 
-#### Eva:
-ik ga werken aan environment concept art
+#### Catequil / Ingmar
+- I'm going to do audio recordings in the studio.
 
-#### Joost:
-ik ga de receptie balie afmaken en aan mijn Nederlands examen voor maandag
+#### Eva
+- Ik ga aan de enemy turn around en dan verder aan decals.
 
-#### Sarenka:
-Ik ga verder werken aan de computer
+#### Joost
+- ID card reader maken en tileable textures maken.
 
-#### Anna:
-Ik ga verder aan de enemy model
+## 21-04-2023
 
-#### Sophie:
-ik ga verder aan de music box
+#### Sophie
+- Oooo beetje laat, maar ik ging de office chair afmaken en daarna nieuwe taken oppakken.
 
-### 14-04-2023
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Gister heb ik level improvements gedaan.
+- Wheelchair camera rotation bug, AI Improvements maybe..., lightning effect implementeren.
 
-#### Calvin:
-Filling in the main-scene using place-holders and working on the puzzels designed in:
-https://github.com/Calvin-Davidson/Paraphrenia/blob/develop/SoundProjects/SoundEffects/VAScript.md
+#### Joost
+- Ik ga de ID card maken en een cardboard box.
 
-#### Ingmar:
+#### Anna
+- High poly afronden van enemy.
 
-#### Eva:
-Ik ga verder met env concept art
+#### Eva
+- Ik ga vandaag mechanical sheets afmaken en dan verder aan mijn decals.
 
-#### Joost:
-Ik ga het bureau, en aan mijn nederlands
+#### Sophie
+- Ik ga de lightning effect afmaken en verder aan de police tape.
 
-#### Sarenka:
-Ik ga vandaag proberen de computer af te maken
+#### Catequil / Ingmar
+- Gonna make a post-processing shader for the enemy's camera and implement audio from the studio recordings.
 
-#### Anna:
-Ik ga verder met de high poly sculpt van de enemy
+## 24-04-2023
 
-#### Sophie:
-ik ga verder met implementeren van de music box en een begin maken aan de breaker box
+#### Eva
+- Werken aan patient model.
 
-### 17-04-2023
+#### Catequil / Ingmar
+- Fixing last issues in-game and filling the level with the last props.
 
-#### Calvin:
-Ik ga verder met de verschillende levels opzetten en de map vulling
+#### Joost
+- Ik ga 2 kartonnen dozen in Unity zetten, daarna pak ik een nieuwe asset op.
 
-#### Ingmar:
-Ik ga verder met de voice chat systemen
+#### Anna
+- High poly model export, mid-poly retopology + Nederlands examen oefenen.
+  (Haar + belt straps komen later.)
 
-#### Eva:
-ik ga voornamelijk aan mijn nederlands, hopelijk misschien env concept art afkrijgen
+## 25-04-2023
 
-#### Joost:
-ik ga mijn Nederlands examen oefenen en werken aan het model en waarschijnlijk ook de textures van de kast voor de storage rooms 
+#### Sarenka
+- Gisteren heb ik de computer afgemaakt en een prullenbak gemaakt. Vandaag ga ik een stoel maken en bezig met de presentatie.
 
-#### Sarenka:
+#### Joost
+- Ik ga werken aan de IV rack.
 
-#### Anna:
+#### Anna
+- Werken aan het low poly model van de vijand.
 
-#### Sophie:
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Voorbereiden van de build met acceptabele prestaties.
 
+#### Eva
+- Verder werken aan de patiënt.
 
-### 18-04-2023
+#### Sophie
+- Ik ga verder met de PowerPoint.
 
-#### Calvin:
+#### Catequil / Ingmar
+- Optimalisatie.
 
-#### Ingmar:
-Working on enemy AI
+## 26-04-2023
 
-#### Eva:
-Afmaken env concept art n kijken naar een andere decal
+#### Catequil / Ingmar
+- Sprint retrospective, maybe make some test builds for during the vacation?
 
-#### Joost:
-Ik ga aan de slag aan de office door, 13:15 heb ik rijles
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Sprint retrospective, probably gonna try improving the game's introduction for a better testing experience.
 
-#### Sarenka:
+#### Eva
+- Sprint retrospective, still working on the patient model.
 
-#### Anna:
+#### Joost
+- Sprint retrospective, finishing up the IV rack hanger thing, maybe texturing it.
 
-#### Sophie:
-ik ga de cable box verder maken en hopelijk snel afkrijgen ;D 
+#### Sophie
+- Sprint retrospective, and creating a setup for the nurse.
 
+#### Anna
+- Sprint retrospective, working on the low poly model of the enemy and my ONV report.
 
-### 19-04-2023
+## 08-05-2023
 
-#### Calvin:
-assets for electric room implemented
+#### Anna
+- Enemy retopology
 
-#### Ingmar:
-Continuing AI work
+#### Catequil / Ingmar
+- User testing
 
-#### Eva:
-ga aan turn arounds for characters
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- User testing
 
-#### Joost:
-office deur af, nieuw object oppakken
+#### Joost
+- IV rack texturing - testing
 
-#### Sarenka:
+#### Eva
+- Patient model finished and sending it to Anna.
 
-#### Anna:
-verder aan enemy sculpt, low poly export
+#### Sophie
+- Today, I want to finish the clothing for the nurse and work on the nurse's base.
 
-#### Sophie:
-ik ga een kleine fix voor de cable box doen en de push door maken. als dit snel af is kan ik daarna nog door
+## 09-05-2023
 
-### 20-04-2023
+#### Joost
+- Today, I'm going to work on creating different textures. If I have time, I'll continue with the file cabinet. I have a driving lesson at 13:00 for an hour.
 
-#### Calvin:
-Level improvements
+#### Catequil / Ingmar
+- I'm going to work on adding a crosshair for the nurse and adjusting the AI behavior.
 
-#### Ingmar:
-I'm going to do audio recordings in the studio
+#### Sophie
+- I'll continue working on the nurse. I'll see how far I can get today.
 
-#### Eva:
-Ik ga aan de enemy turn around en dan verder aan decals
+#### Eva
+- I'll explore different types of decals I can create and start working on them.
 
-#### Joost:
-ID card reader maken en tileable textures maken
+#### Anna
+- I'll continue with the retopology of the enemy.
 
-#### Sarenka:
-Verder werken aan assets
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Documentation.
 
-#### Anna:
-verder aan enemy sculpt, werken aan clothing
+## 10-05-2023
 
-#### Sophie:
+#### Joost
+- Today, I'm going to create 2 more textures and then continue working on the file cabinet.
 
-### 21-04-2023
-Gonna make a post processing shader for the enemy's camera, and implement audio from the studio recordings
+#### Catequil / Ingmar
+- I'll continue with optimizations, AI behavior improvements, and the crosshair.
 
-#### Calvin:
-Wheelchair camera rotation bugg, AI Improvements maybe. . ., lightning effect implementeren
+#### Sarenka
+- Yesterday, I did some testing, and today I'll work on creating tasks and focus on lighting and VFX.
 
-#### Ingmar:
+#### Sophie
+- I'm going to open Substance Painter.
 
-#### Eva:
-ik ga vandaag mechanical sheets afkmaken en dan verder aan mijn decals
+#### Anna
+- I'll continue working on the retopology of the enemy mesh.
 
-#### Joost:
-ik ga de ID card maken en een carboard box
+#### Eva
+- I'll work on creating variant magazine decals.
 
-#### Sarenka:
+## 11-05-2023
 
-#### Anna:
-high poly afronden van enemy
-#### Sophie:
-ik ga de lightning effect afmaken en verder aan de police tape
+#### Anna
+- Today, I'll finish the retopology for the enemy model, work on UVs, and see if I can start retopologizing the patient.
 
-### 24-04-2023
+#### Joost
+- I have my oral exam for ONV today, so I'll pick up a new asset later.
 
-#### Calvin:
+#### Sarenka
+- I'll continue working on my chair and then start a new asset.
 
-#### Ingmar:
-Fixing last issues in-game and filling the level with the last props
+#### Sophie
+- I'll be working on animations for the nurse today!!
 
-#### Eva:
-Werken aan patient model
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Filling up the level.
 
-#### Joost:
-ik ga 2 kartonnen dozen in unity zetten, daarna pak ik een nieuwe asset op
+#### Eva
+- I'll finish the third magazine and then pick up a 3D task.
 
-#### Sarenka:
+#### Catequil / Ingmar
+- I'm going to work on further optimization and lighting.
 
-#### Anna:
-High poly model export, mid-poly retopology + nederlands examen oefenen
-(haar + belt straps komen later)
+## 12-05-2023
 
-#### Sophie:
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Making/implementing ability changes.
 
-### 25-04-2023
+#### Sarenka
+- I'll finish the chair and then continue working on a new object.
 
-#### Calvin:
-Build voorbereiden met acceptable performance
+#### Sophie
+- I want to finish the Nurse animations today :D
 
-#### Ingmar:
-Optimizations
+#### Joost
+- I'll be studying for my ONV exam retake and working on the toilet.
 
-#### Eva:
-Verder aan patient
+#### Anna
+- Finishing the retopology of the enemy model, UV mapping, and starting the retopology of the patient.
 
-#### Joost:
-ik ga werken aan de IV rack
+#### Eva
+- Remodeling the bucket.
 
-#### Sarenka:
-Gister heb ik de comuter afgemaakt en een prullebak gemaakt en vandaag ga ik een stoel maken en bezig voor de presentatie
+## 15-05-2023
 
-#### Anna:
-Werken aan low poly model enemy
+#### Joost
+- Texturing and improving the toilet, working on my ONV.
 
-#### Sophie:
-ik ga verder aan de powerpoint
+#### Sophie
+- Starting the bookcase today.
 
-### 26-04-2023
+#### Sarenka
+- Finished the chair on Friday, filled the final scene, and started working on an exit sign which I'll continue with today. After that, I'll move on to a new object.
 
-#### Calvin:
-sprint retrospective, probably gonna try improving the game's introduction for a better testing experience
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Implementing Nurse animations and working on more level design.
 
-#### Ingmar:
-sprint retrospective, maybe make some test builds for in the vacation?
+#### Anna
+- Finishing UVs and starting the retopology of the patient.
 
-#### Eva:
-sprint retrospective, nog even aan patient zitten
+#### Eva
+- Since we're starting with more props, today I'll put some of my decals in a branch. Also, continuing to work on the bucket UI.
 
-#### Joost:
-sprint retrospective, IV rack kapstok ding afmodelen, misschien texturen
+#### Catequil / Ingmar
+- Finalizing the UV rescaling for procedural mesh, optimizing scene lighting, and documenting scripts.
 
-#### Sarenka:
+## 16-05-2023
 
-#### Anna:
-Sprint retrospective, werken aan low poly model enemy en aan mijn ONV verslag 
+#### Joost
+- Working on my ONV and continuing with the Numlock. (I'm renaming the Trello card because it's a bit confusing now.)
 
-#### Sophie:
-sprint retrospective, en opzet maken voor de nurse
+#### Catequil / Ingmar
+- Continuing with documentation.
 
-### 08-05-2023
+#### Eva
+- Adding more decals to Unity and working on the water dispenser.
 
-#### Calvin:
-User testing
+## 17-05-2023
 
-#### Ingmar:
-User Testing
+#### Anna
+- Continuing with the retopology of the patient.
 
-#### Eva:
-patient model af n sturen naar Anna
+#### Sarenka
+- Starting a new asset.
 
-#### Joost:
-IV rack texturing - testing
+#### Catequil / Ingmar
+- Continuing with documentation.
 
-#### Sarenka:
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+- Working on level design and filling the level with more assets.
 
-#### Anna:
-Enemy retopology
+#### Joost
+- Working on my ONV and a bench.
+- Preparing renders for the end of this sprint.
 
-#### Sophie:
-Ik wil vandaag de kleding afmaken van de nurse en de nurse base uitwerken
+#### Eva
+- Finishing the UVs for the water dispenser and starting the models for the food tray.
 
-### 09-05-2023
+## 19-05-2023
 
-#### Calvin:
-Documentatie
+#### Eva
+- Finishing the corkboard.
+- Wrapping UVs for the corkboard.
 
-#### Ingmar:
-I'm gonna work on adding a crosshair for the nurse and adjusting the AI behavior
+## 22-05-2023
 
-#### Eva:
-Ik ga kijken naar wat voor soort decals ik kan maken nog en daar mee beginnen
+#### Catequil / Ingmar
+  - Continue with documentation.
+  - Maybe prepare something for a final user test.
 
-#### Joost:
-Ik ga vandaag verschillende textures maken, als ik er aan toe kom ga ik verder met de file cabinet. Ik heb om 13:00 rijles voor een uurtje
+#### ๖̶̶̶ζ͜͡Croyke // Calvin
+  - Merge enemy player.
+  - Maybe implement bookcases.
+  - Create a Simon says puzzle/mechanic (4 color memory game).
+  - Work on the padding room.
 
-#### Sarenka:
+#### Joost
+  - Work on the sink asset and ONV.
 
-#### Anna:
-ik ga verder met retopology van de enemy
+#### Sarenka
+  - Texture Eva's food tray.
+  - Work on the showerhead.
 
-#### Sophie:
-Ik ga verder met de nurse, moet nog kijken hoe ver ik kom vandaag
+#### Anna
+  - Work on the textures of the patient model.
+  - Upload the low poly model and see what else can be done.
 
-### 10-05-2023
+#### Eva
+  - Model and UV unwrap a plastic cup.
+  - Work on sheets.
 
-#### Calvin:
+#### Sophie
+  - Fill in the standup.
+  - Rig the character and add the bookcase in Unity.
 
-#### Ingmar:
-Continue with optimizations, AI behavior improvements and crosshair
+## 23-05-2023
 
-#### Eva:
-Ik ga verder aan magazine decal om varianten te maken
+#### Eva
+   - Art sheets maken
 
-#### Joost:
-ik ga vandaag weer 2 textures maken, daarna verder met de file cabinet
+#### Joost
+   - Renders maken, ONV nog nakijken of ik iets mis
 
-#### Sarenka:
-Ik heb gister gestest en ga vandaag wat taken maken en bezig met belichting en vfx
+#### Sarenka
+   - Renders maken
 
-#### Anna:
-verder met retopoly mesh enemy
+#### Sophie
+   - Ik wil vandaag aan de rig werken en kijken naar de presentatie
 
-#### Sophie:
-ik ga substance painter openen
+## 24-03-2023
 
-### 11-05-2023
+#### Sarenka
+   - Verder met de douche
+   - Nieuwe trello taak oppakken
 
-#### Calvin:
-Level opvullen
+#### Anna
+   - Rig patient
+   - Animations patient
+   - Assets die nog gemaakt moeten worden
 
-#### Ingmar:
-I'm gonna work on further optimization and lighting
+#### Joost
+   - Nieuwe objecten oppakken
+   - Renders maken
 
-#### Eva:
-ik ga de derde magazine afmaken en daarna een 3D taak oppakken 
+#### Sophie
+   - Werken aan presentatie
+   - character fixes
 
-#### Joost:
-Ik heb vandaag mijn ONV mondeling, ik pak verder een nieuwe asset op
+#### Eva
+   - Werken aan documentatie
+   - Sheets
 
-#### Sarenka:
-Ik ga verder werken aan mijn stoel en ga daarna met een nieuwe asset beginnen
+#### Calvin
+   - Blood-room volledig afmaken
+   - Small-final product user test
+   - Tooltip-menu improvements
 
-#### Anna:
-Vandaag rond ik retopology voor de enemy model af, doe de UV's en ga kijken of ik kan beginnen met het retopologizen van de patiënt
+## 25-05-2023
 
-#### Sophie:
-Ik ga werken aan de animaties voor de nurse!!
+#### Sarenka
+   - Final scene art-pass
+   - renders maken
 
-### 12-05-2023
+#### Joost
+   - Renders maken
+   - Alles inleveren
 
-#### Calvin:
-Aye-ability changes maken/implementeren
+#### Eva
+   - Verder met inleveren examen onderdelen
 
-#### Ingmar:
+#### Calvin
+   - SFX
+   - User-testing / build-testing
 
-#### Eva:
-Bucket opnieuw modelen
+#### Sophie
+   - Presentatie
 
-#### Joost:
-ik ga aan mijn ONV examen herkansing en aan de WC
+#### Ingmar
+   - SFX
 
-#### Sarenka:
-Ik ga de stoel afmaken en dan ga ik verder aan een nieuw object 
+#### Anna
+   - Animations van patient
+   - Renders
 
-#### Anna:
-Retopology afmaken van enemy model, UV'en en starten met retopology van de patient
-
-#### Sophie:
-Ik wil de Nurse animaties vandaag afmaken :D
-
-### 15-05-2023
-
-#### Calvin:
-Nurse animation's implementation, more level design 
-
-#### Ingmar:
-Finalizing the UV rescaling for procedural mesh, optimizing scene lighting, documenting scripts
-
-#### Eva:
-Doordat we gaan beginnen aan meer decor, ga ik vandaag wat van mijn decals in een branch zetten. Verder nog werken aan bucket UI.
-
-#### Joost:
-Ik ga de wc verder texturen en nog wat verbeteren aan mijn onv
-
-#### Sarenka:
-Vrijdag heb ik de stoel afgemaakt, de final scene opgevult en was begonnen met een exit sign waar ik vandaag mee verder ga. Als dat af is ga ik verder aan een nieuw object
-
-#### Anna:
-UV's afronden en beginnen aan retopo patient
-
-#### Sophie:
-ik ga aan de boekenkast beginnen vandaag
-
-### 16-05-2023
-
-#### Calvin:
-
-#### Ingmar:
-Ik ga verder met documentatie
-
-#### Eva:
-Verder wat decals toevoegen aan unity, verder werken aan water dispenser
-
-#### Joost:
-Ik ga wat werken aan mijn ONV. Ook ga ik verder met de numlock (ik rename de trello card omdat die nu wat confusing is)
-
-#### Sarenka:
-
-#### Anna:
-High poly maps baken en samenvoegen tot 2 materials
-
-#### Sophie:
-
-### 17-05-2023
-
-#### Calvin:
-Level design / filling the level with more assets
-
-#### Ingmar:
-Continue with documentation
-
-#### Eva:
-Waterdispenser UV afmaken, beginnen aan modellen van food tray
-
-#### Joost:
-ik ga werken aan mijn ONV en aan een bench :)
-en renders vast maken voor het inleveren aan het einde van deze sprint
-
-#### Sarenka:
-Ik ga met een nieuwe asset beginnen
-
-#### Anna:
-Ik ga verder met de retopology van de patient
-
-#### Sophie:
-
-### 19-05-2023
-
-#### Calvin:
-
-#### Ingmar:
-
-#### Eva:
-Corkbord afmaken en uv wrappen
-#### Joost:
-
-#### Sarenka:
-
-#### Anna:
-
-#### Sophie:
-
-### 22-05-2023
-
-#### Calvin:
-Enemy player merge,
-Maybe implement bookcases 
-Simon says puzzle/mechanic ( 4 color memory game )
-Padding room 
-
-#### Ingmar:
-Continue with documentation, and maybe prepare something for a final user test
-
-#### Eva:
-Plastic cup modelen en uv wrappen, aan sheets werken
-
-#### Joost:
-sink asset en ONV
-
-#### Sarenka:
-Ik ga eva's food tray texturen en dan ga ik de showerhead maken
-
-#### Anna:
-Ik ga werken aan de textures van de patient model, low poly model uploaden en daarna kijken wat ik nog kan doen
-
-#### Sophie:
-Ik ga de standup invullen, oh en ik ga het character riggen en de bookcase in unity doen 
-
-### 23-05-2023
-
-#### Calvin:
-
-#### Ingmar:
-
-#### Eva:
-Art sheets maken
-
-#### Joost:
-renders maken, onv nog nakijken of ik iets mis
-
-#### Sarenka:
-Renders maken
-
-#### Anna:
-
-#### Sophie:
-Ik wil vandaag aan de rig werken en kijken naar de presentatie
-
-### 24-05-2023
-
-#### Calvin:
-Blood-room compleet implementeren.
-
-Small-final product user test.
-
-Tooltip-menu improvements
-
-#### Ingmar:
-
-#### Eva:
-Werken aan mijn documentatie en sheets
-
-#### Joost:
-nieuwe objecten oppakken en renders maken
-
-#### Sarenka:
-Verder met de douche en dan aan een nieuw object
-
-#### Anna:
-Rig patiënt, animaties patiënt en evt. assets die nog gemaakt moeten worden
-
-#### Sophie:
-ik ga werken aan de presentatie en mogelijke character fixes
-
-### 25-05-2023
-
-#### Calvin:
-Meer SFX, User-testing / build testing
-
-#### Ingmar:
-SFX 
-#### Eva:
-Verder dingen klaarmaken voor inleveren
-
-#### Joost:
-renders maken en alles klaarmaken voor het inleveren.
-
-#### Sarenka:
-Vandaag ga ik de final scene nog een keer opvullen met de laatste props en daarna ga ik meer renders maken
-
-#### Anna:
-Animaties van de patiënt en renders maken om in te leveren
-
-#### Sophie:
-Ik ga aan de slag met de presentatie
-
-### 26-05-2023
-Project opleveren, game nog is 100% doornemen, beeldmaterial opnemen en alles inlevern wat voor examen ingeleverd moet worden.
+#### 26-05-2023
+Laatste dag van het project dus laatste changes in de documentatie, presentatie met de klant en feedback noteren.
