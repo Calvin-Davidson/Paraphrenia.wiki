@@ -2,6 +2,7 @@
 * [Trello/Planning](https://trello.com/b/w60wkKSU/examen-paraphrenia)
 * [Sprint restrospectives](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Sprint-Retrospectives)
 * [Testing results](https://github.com/Calvin-Davidson/Paraphrenia/wiki/User-tests)
+* [Stand-ups & Stand-downs](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Stand-ups-&-Stand-downs)
 
 # Paraphrenia Design Documents
 * [Concepts](https://github.com/Calvin-Davidson/Paraphrenia/wiki/Concepts)
