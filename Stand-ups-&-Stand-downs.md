@@ -1,7 +1,7 @@
 ## 21-03-2023
 
 #### Eva
-- Worked on my onepage.
+- working on my onepage.
 
 #### Joost
 - Worked a bit on my personal concept.
