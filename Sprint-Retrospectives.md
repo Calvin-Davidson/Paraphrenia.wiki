@@ -26,7 +26,7 @@ Our main feedback points:
 
 # Post Mortem
 
-Looking back at the project, some of the decisions we made within the context of our team and budget would have been different if we had different team members or budget. We also overscoped.
+Looking back at the project, some of the decisions we made within the context of our team and budget would have been different if we had different team members or budget. We also overscoped. However, we did reach our wants and needs for gameplay mechanics, audiovisual quality, and performance.
 
 ### Unreal Engine
 
@@ -39,3 +39,15 @@ For Unity, the free multiplayer systems are simply not sufficient for a game lik
 ### Product scope
 
 Our product scope was simply too big. We built what basically equates to a 15 week project within 9 weeks. This led to a lack of polishing and details.
+
+### Gameplay mechanics
+
+Our gameplay mechanics were very solid. Even though the client had their initial doubts, they were convinced in the end that the mechanics worked well in the way we designed them, though they could still be improved upon further.
+
+### Audiovisual quality
+
+The audiovisual quality of our game was great. We had a good atmosphere built in our scene, with immersive background music and sound effects.
+
+### Performance
+
+Despite our extremely high visual fidelity for a Unity game, we still managed to reach up to 90FPS on our benchmark hardware, on medium settings.
