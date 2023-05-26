@@ -2,6 +2,7 @@ Our daily stand-ups and stand-downs have been done trough discord, this is a rep
 
 We choose to use discord for the standup documentation as it's easy to read and everyone get's notified about who is doing what.
 
+Standups and standowns are split in 2 sections. ( there is a white space between the sections ). Section 1 is the standup where section 2 is the standdown.
 
 ## 21-03-2023
 
