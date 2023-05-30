@@ -18,6 +18,12 @@ Improvement points:
 * We should have communicated non-product related tasks better
 * Our work tempo should have been better
 
+Action points:
+* We will make sure to minimize distractions, so we can focus on our tasks
+_This will be done by holding each other accountable when doing things that are not related to our work. For example, calling out a teammate that is watching an unrelated youtube video._
+* We will make sure the non-product related tasks do not get in the way of the product related tasks
+_This will be done by working together to finish these tasks as quickly as possible._
+
 # Sprint 2
 
 ### Product Retrospective
@@ -37,6 +43,20 @@ Improvement points:
 * Our work tempo could have been better
 * We could have adapted better to sick teammates and shifting deadlines
 
+Old action points:
+* We will make sure to minimize distractions, so we can focus on our tasks
+* We will make sure the non-product related tasks do not get in the way of the product related tasks
+
+We did minimize distractions, and we did get all the non-product related tasks done. However, we still want to bring the first action point over to next sprint as we still have concerns with it. We did have issues with some tasks taking too long, with an unclear time of completion.
+
+New action points:
+* We will make sure to minimize distractions, so we can focus on our tasks
+_This will be done by holding each other accountable when doing things that are not related to our work. For example, calling out a teammate that is watching an unrelated youtube video._
+* We will adapt to deadline changes by holding meetings to discuss our planning
+_This means we will re-review our to-do's and userstories and move some to the product backlog when we decide they are too low of a priority in the case of a shifting deadline, while also making sure to take this into consideration to begin with by balancing the creation of high priority and low priority tasks each sprint._
+* Make the completion time of long tasks more concrete
+_This means that to-do's that take long will be discussed in detail, so that we can get a good idea of how long it will take to complete the task._
+
 # Sprint 3
 
 ### Product Retrospective
@@ -55,6 +75,20 @@ Improvement points:
 * We could have better in resolving conflicts of interest/opinions within our team
 * We could have been more clear in communicating our visions within our team
 
+Old action points:
+* We will make sure to minimize distractions, so we can focus on our tasks
+* We will adapt to deadline changes by holding meetings to discuss our planning
+
+We actually had more issues with distractions this sprint as we had last sprint. This could still be improved upon, so we want to keep it as an action point. Thankfully we did not have any deadline shifts, so our second action point did not really come up. However, during this sprint, our main issue became communication between the developers and artists, which could have been much better. Often, we didn't know what the other half of the team was working on right at that moment. Combined with the long task completion times not becoming any more clear, and there was a lot of uncertainty and stress within the team.
+
+New action points:
+* We will make sure to minimize distractions, so we can focus on our tasks
+_This will be done by holding each other accountable when doing things that are not related to our work. For example, calling out a teammate that is watching an unrelated youtube video._
+* We will set more strict deadlines for long tasks
+_We will do this by seting deadlines for to-do's and holding each other accountable if those deadlines are not met._
+* We will improve communication between artists and developers
+_We will do this by taking moments to discuss any changes that come up within one half of the team, to make sure the other half of the team also understands and agrees with this change._
+
 # Post Mortem
 
 Looking back at the project, some of the decisions we made within the context of our team and budget would have been different if we had different team members or budget. We also overscoped, and our work tempo and team-wide decisionmaking did not reflect this very well. We also had a lot of issues with task distribution, and communication between the techincal and visual teams. However, we did reach our wants and needs for gameplay mechanics, audiovisual quality, and performance.
@@ -69,7 +103,7 @@ For Unity, the free multiplayer systems are simply not sufficient for a game lik
 
 ### Product scope
 
-Our product scope was simply too big. We built what basically equates to a 15 week project within 9 weeks. This led to a lack of polishing and details.
+Our product scope was simply too big. We built what basically equates to a 15 week project within 9 weeks. This led to a lack of polishing and details. Some team members being sick, and a shifting deadline in sprint 2 also did not help, causing us to rush too much, which hurt communication.
 
 ### Gameplay mechanics
 
