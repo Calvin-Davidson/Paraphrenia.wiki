@@ -1,5 +1,7 @@
 # Sprint 1
 
+### Product Retrospective
+
 During sprint 1, we set up most of the technical backbone systems. This includes the multiplayer systems, audio systems, and interaction systems. However, due to our focus on these backbone systems, we lacked gameplay features. We also lacked some gameplay for our patient player, leading in that character being rather boring to play.
 
 Our main feedback points:
@@ -7,7 +9,18 @@ Our main feedback points:
 * Make the patient more interesting to play
 * Decrease brightness of the level
 
+### Workflow retrospective
+
+During sprint 1, we quickly came up with a concept, which we all iterated upon, and communicated with our client. We set up tasks very quickly as well. However, due to the artists having personal exam tasks, they could not work a whole lot on the product itself. This was communicated decently, but could have been communicated better. All artists agreed their work tempo could have been improved as well.
+
+Improvement points:
+* Artists should have distributed their tasks better
+* We should have communicated non-product related tasks better
+* Our work tempo should have been better
+
 # Sprint 2
+
+### Product Retrospective
 
 During sprint 2, we made up for the lacking gameplay features, but we overdid it a little, leading to high complexity for our game. We lacked tutorials / easing in with our mechanics.
 
@@ -16,7 +29,17 @@ Our main feedback points:
 * Not enough tutorials
 * Easy to get lost in the level without anything giving directions
 
+### Workflow retrospective
+
+During sprint 2, we communicated quickly to streamline our tasks to make sure they are well distributed. We used our streamlined tasks to finish our work quickly. However, an unexpected deadline change, we had to make some difficult decisions as to which to-do's to cut, and we made the choice to move the user test to the beginning of sprint 3, as we had sufferered from sick team members, making the deadline very thight for us finishing our product.
+
+Improvement points:
+* Our work tempo could have been better
+* We could have adapted better to sick teammates and shifting deadlines
+
 # Sprint 3
+
+### Product Retrospective
 
 During sprint 3, we fixed the drastic majority of issues in sprint 2. We playtested, and made adjustments accordingly. However, due to shorter work times than expected due to sudden days off, we did not have enough time to finish everything. Some of our changes were also interpreted differently between client and development team.
 
@@ -24,9 +47,17 @@ Our main feedback points:
 * Be careful about your vision, and sticking to it
 * Some details were missing
 
+### Workflow retrospective
+
+At one point during sprint 3, there was confusion within the team regarding the direction we were taking in the sprint and the plan for the eye-switch mechanic. This should have been discussed more effectively to ensure clarity for everyone. Our artists stepped up their work tempo and did finish most of their tasks. Thankfully we didn't have any more major issues with sick teammates, or shifting deadlines.
+
+Improvement points:
+* We could have better in resolving conflicts of interest/opinions within our team
+* We could have been more clear in communicating our visions within our team
+
 # Post Mortem
 
-Looking back at the project, some of the decisions we made within the context of our team and budget would have been different if we had different team members or budget. We also overscoped. However, we did reach our wants and needs for gameplay mechanics, audiovisual quality, and performance.
+Looking back at the project, some of the decisions we made within the context of our team and budget would have been different if we had different team members or budget. We also overscoped, and our work tempo and team-wide decisionmaking did not reflect this very well. We also had a lot of issues with task distribution, and communication between the techincal and visual teams. However, we did reach our wants and needs for gameplay mechanics, audiovisual quality, and performance.
 
 ### Unreal Engine
 
