@@ -20,8 +20,10 @@ Improvement points:
 
 Action points:
 * We will make sure to minimize distractions, so we can focus on our tasks
+
 _This will be done by holding each other accountable when doing things that are not related to our work. For example, calling out a teammate that is watching an unrelated youtube video._
 * We will make sure the non-product related tasks do not get in the way of the product related tasks
+
 _This will be done by working together to finish these tasks as quickly as possible._
 
 # Sprint 2
@@ -51,10 +53,13 @@ We did minimize distractions, and we did get all the non-product related tasks d
 
 New action points:
 * We will make sure to minimize distractions, so we can focus on our tasks
+
 _This will be done by holding each other accountable when doing things that are not related to our work. For example, calling out a teammate that is watching an unrelated youtube video._
 * We will adapt to deadline changes by holding meetings to discuss our planning
+
 _This means we will re-review our to-do's and userstories and move some to the product backlog when we decide they are too low of a priority in the case of a shifting deadline, while also making sure to take this into consideration to begin with by balancing the creation of high priority and low priority tasks each sprint._
 * Make the completion time of long tasks more concrete
+
 _This means that to-do's that take long will be discussed in detail, so that we can get a good idea of how long it will take to complete the task._
 
 # Sprint 3
@@ -83,10 +88,13 @@ We actually had more issues with distractions this sprint as we had last sprint.
 
 New action points:
 * We will make sure to minimize distractions, so we can focus on our tasks
+
 _This will be done by holding each other accountable when doing things that are not related to our work. For example, calling out a teammate that is watching an unrelated youtube video._
 * We will set more strict deadlines for long tasks
+
 _We will do this by seting deadlines for to-do's and holding each other accountable if those deadlines are not met._
 * We will improve communication between artists and developers
+
 _We will do this by taking moments to discuss any changes that come up within one half of the team, to make sure the other half of the team also understands and agrees with this change._
 
 # Post Mortem
