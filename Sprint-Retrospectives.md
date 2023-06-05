@@ -9,6 +9,10 @@ Our main feedback points:
 * Make the patient more interesting to play
 * Decrease brightness of the level
 
+Actions taken:
+* [As patient I want more to-do](https://trello.com/c/HarAmzKT/131-us-12-as-patient-player-i-want-more-to-do-so-im-not-only-looking-around-for-clues)
+
+
 ### Workflow retrospective
 
 During sprint 1, we quickly came up with a concept, which we all iterated upon, and communicated with our client. We set up tasks very quickly as well. However, due to the artists having personal exam tasks, they could not work a whole lot on the product itself. This was communicated decently, but could have been communicated better. All artists agreed their work tempo could have been improved as well.
@@ -37,9 +41,14 @@ Our main feedback points:
 * Not enough tutorials
 * Easy to get lost in the level without anything giving directions
 
+Actions taken
+* [Explain user abilities](https://trello.com/c/67iEF2CD/150-us-13-as-player-i-want-a-better-understanding-of-what-my-abilities-are-and-what-the-goal-of-the-game-is-this-so-i-have-a-clear-g)
+* [Rework eye-switch to be less overpowered](https://trello.com/c/VptUmgTq/153-us-16-as-player-i-want-to-be-more-punished-for-using-the-eye-switch-ability-to-make-the-game-more-challenging)
+
+
 ### Workflow retrospective
 
-During sprint 2, we communicated quickly to streamline our tasks to make sure they are well distributed. We used our streamlined tasks to finish our work quickly. However, an unexpected deadline change, we had to make some difficult decisions as to which to-do's to cut, and we made the choice to move the user test to the beginning of sprint 3, as we had sufferered from sick team members, making the deadline very thight for us finishing our product.
+During sprint 2, we communicated quickly to streamline our tasks to make sure they are well distributed. We used our streamlined tasks to finish our work quickly. However, after an unexpected deadline change, we had to make some difficult decisions as to which to-dos to cut, and we made the choice to move the user test to the beginning of sprint 3, as we had suffered from sick team members, making the deadline very tight for us finishing our product.
 
 Improvement points:
 * Our work tempo could have been better
@@ -71,6 +80,8 @@ During sprint 3, we fixed the drastic majority of issues in sprint 2. We playtes
 Our main feedback points:
 * Be careful about your vision, and sticking to it
 * Some details were missing
+
+No actions are taken as the product is considered done as of this moment. If development would continue the feedback points need to be re-discussed.
 
 ### Workflow retrospective
 
