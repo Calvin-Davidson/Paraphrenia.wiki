@@ -20,7 +20,7 @@ During sprint 1, we quickly came up with a concept, which we all iterated upon, 
 Improvement points:
 * Artists should have distributed their tasks better
 * We should have communicated non-product related tasks better
-* Our work tempo should have been better
+* We need to finish more tasks each day, so we need to improve our work tempo
 
 Action points:
 * We will make sure to minimize distractions, so we can focus on our tasks
@@ -51,7 +51,7 @@ Actions taken
 During sprint 2, we communicated quickly to streamline our tasks to make sure they are well distributed. We used our streamlined tasks to finish our work quickly. However, after an unexpected deadline change, we had to make some difficult decisions as to which to-dos to cut, and we made the choice to move the user test to the beginning of sprint 3, as we had suffered from sick team members, making the deadline very tight for us finishing our product.
 
 Improvement points:
-* Our work tempo could have been better
+* We need to finish more tasks each day, so we need to improve our work tempo
 * We could have adapted better to sick teammates and shifting deadlines
 
 Old action points:
