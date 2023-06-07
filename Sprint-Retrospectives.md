@@ -34,7 +34,7 @@ _This will be done by working together to finish these tasks as quickly as possi
 
 ### Product Retrospective
 
-During sprint 2, we made up for the lacking gameplay features, but we overdid it a little, leading to high complexity for our game. We lacked tutorials / easing in with our mechanics.
+During sprint 2, we made up for the lacking gameplay features, but we overdid it a little, leading to high complexity for our game. We lacked tutorials/easing in with our mechanics.
 
 Our main feedback points:
 * Patient abilities too complex
@@ -66,7 +66,7 @@ New action points:
 _This will be done by holding each other accountable when doing things that are not related to our work. For example, calling out a teammate that is watching an unrelated youtube video._
 * We will adapt to deadline changes by holding meetings to discuss our planning
 
-_This means we will re-review our to-do's and userstories and move some to the product backlog when we decide they are too low of a priority in the case of a shifting deadline, while also making sure to take this into consideration to begin with by balancing the creation of high priority and low priority tasks each sprint._
+_This means we will re-review our to-do's and userstories and move some to the product backlog when we decide they are too low of a priority in the case of a shifting deadline, while also making sure to take this into consideration to begin with, by balancing the creation of high priority and low priority tasks each sprint._
 * Make the completion time of long tasks more concrete
 
 _This means that to-do's that take long will be discussed in detail, so that we can get a good idea of how long it will take to complete the task._
@@ -75,20 +75,20 @@ _This means that to-do's that take long will be discussed in detail, so that we 
 
 ### Product Retrospective
 
-During sprint 3, we fixed the drastic majority of issues in sprint 2. We playtested, and made adjustments accordingly. However, due to shorter work times than expected due to sudden days off, we did not have enough time to finish everything. Some of our changes were also interpreted differently between client and development team.
+During sprint 3, we fixed the drastic majority of issues in sprint 2. We playtested, and made adjustments accordingly. However, due to shorter work times than expected due to sudden days off, we did not have enough time to finish everything. Some of our changes were also interpreted differently between client and development team, where the client thought the game was more comical this sprint, whereas the game was purely horror in the last sprint.
 
 Our main feedback points:
 * Be careful about your vision, and sticking to it
-* Some details were missing
+* Some details/quality of life features were missing like head bobbing for the camera, when walking
 
 No actions are taken as the product is considered done as of this moment. If development would continue the feedback points need to be re-discussed.
 
 ### Workflow retrospective
 
-At one point during sprint 3, there was confusion within the team regarding the direction we were taking in the sprint and the plan for the eye-switch mechanic. This should have been discussed more effectively to ensure clarity for everyone. Our artists stepped up their work tempo and did finish most of their tasks. Thankfully we didn't have any more major issues with sick teammates, or shifting deadlines.
+At one point during sprint 3, there was confusion within the team regarding the direction we were taking in the sprint and the plan for the eye-switch mechanic. This should have been discussed more effectively to ensure clarity for everyone. Our artists stepped up their work tempo and did finish most of their tasks. Thankfully, we didn't have any more major issues with sick teammates or shifting deadlines.
 
 Improvement points:
-* We could have better in resolving conflicts of interest/opinions within our team
+* We could have been better in resolving conflicts of interest/opinions within our team
 * We could have been more clear in communicating our visions within our team
 
 Old action points:
@@ -110,7 +110,7 @@ _We will do this by taking moments to discuss any changes that come up within on
 
 # Post Mortem
 
-Looking back at the project, some of the decisions we made within the context of our team and budget would have been different if we had different team members or budget. We also overscoped, and our work tempo and team-wide decisionmaking did not reflect this very well. We also had a lot of issues with task distribution, and communication between the techincal and visual teams. However, we did reach our wants and needs for gameplay mechanics, audiovisual quality, and performance.
+Looking back at the project, some of the decisions we made within the context of our team and budget would have been different if we had different team members or budget. We also overscoped, and our work tempo and team-wide decisionmaking did not reflect this very well. We also had a lot of issues with task distribution, and communication between the technical and visual teams. However, we did reach our wants and needs for gameplay mechanics, audiovisual quality, and performance.
 
 ### Unreal Engine
 
@@ -118,7 +118,7 @@ Unreal Engine was not an option for us due to the specializations of our team. W
 
 ### Plugins
 
-For Unity, the free multiplayer systems are simply not sufficient for a game like Paraphrenia, although our experience may have been different because we did not have access to proper wifi connections. The IT team of our college did not allow us to use the normal wifi network for our multiplayer systems, forcing us to rely to unstable mobile phone hotspots. We may have had a better experience if we had the paid multiplayer plugin. The same applies to voice chat. Unity does not support good voice chat for free. There is a paid plugin that would have improved it.
+For Unity, the free multiplayer systems are simply not sufficient for a game like Paraphrenia, although our experience may have been different because we did not have access to proper WiFi connections. The IT team of our college did not allow us to use the normal WiFi network for our multiplayer systems, forcing us to rely to unstable mobile phone hotspots. We may have had a better experience if we had the paid multiplayer plugin. The same applies to voice chat. Unity does not support good voice chat for free. There is a paid plugin that would have improved it.
 
 ### Product scope
 
