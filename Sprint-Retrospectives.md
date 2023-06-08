@@ -11,7 +11,7 @@ Our main feedback points:
 
 Actions taken:
 * [As patient I want more to-do](https://trello.com/c/HarAmzKT/131-us-12-as-patient-player-i-want-more-to-do-so-im-not-only-looking-around-for-clues)
-
+* [Added more puzzles](https://trello.com/c/9uiorw0X/14-us-5-as-the-player-i-want-to-be-able-to-solve-puzzles-so-that-i-can-progress-in-the-game)
 
 ### Workflow retrospective
 
@@ -44,7 +44,7 @@ Our main feedback points:
 Actions taken
 * [Explain user abilities](https://trello.com/c/67iEF2CD/150-us-13-as-player-i-want-a-better-understanding-of-what-my-abilities-are-and-what-the-goal-of-the-game-is-this-so-i-have-a-clear-g)
 * [Rework eye-switch to be less overpowered](https://trello.com/c/VptUmgTq/153-us-16-as-player-i-want-to-be-more-punished-for-using-the-eye-switch-ability-to-make-the-game-more-challenging)
-
+* [Green ghost residue for navigation](https://trello.com/c/OlmTRx51/165-us-18-as-the-player-i-want-indicators-so-i-know-where-to-go-and-how-to-solve-puzzles)
 
 ### Workflow retrospective
 
